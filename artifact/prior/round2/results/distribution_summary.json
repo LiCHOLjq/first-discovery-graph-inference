@@ -1,0 +1,362 @@
+[
+  {
+    "graph": "cora",
+    "fanout": [
+      2,
+      8
+    ],
+    "context": "near",
+    "cells": 16,
+    "median_variance_ratio": 1.0513880493001324,
+    "median_max_mean_shift": 0.003081168979406357,
+    "median_ks_D": 0.05615234375,
+    "significant_bonferroni_05": 0,
+    "median_isolated_node_ratio": 2.4399918066337865,
+    "median_isolated_edge_ratio": 2.108567769250015
+  },
+  {
+    "graph": "cora",
+    "fanout": [
+      2,
+      8
+    ],
+    "context": "far",
+    "cells": 16,
+    "median_variance_ratio": 0.9978834861186539,
+    "median_max_mean_shift": 0.00396651029586792,
+    "median_ks_D": 0.0400390625,
+    "significant_bonferroni_05": 0,
+    "median_isolated_node_ratio": 2.4399918066337865,
+    "median_isolated_edge_ratio": 2.108567769250015
+  },
+  {
+    "graph": "cora",
+    "fanout": [
+      2,
+      8
+    ],
+    "context": "isolated_near",
+    "cells": 16,
+    "median_variance_ratio": 0.9842114490795657,
+    "median_max_mean_shift": 0.003275364637374878,
+    "median_ks_D": 0.0361328125,
+    "significant_bonferroni_05": 0,
+    "median_isolated_node_ratio": 2.4399918066337865,
+    "median_isolated_edge_ratio": 2.108567769250015
+  },
+  {
+    "graph": "cora",
+    "fanout": [
+      2,
+      8
+    ],
+    "context": "random32",
+    "cells": 16,
+    "median_variance_ratio": 1.0153772324448087,
+    "median_max_mean_shift": 0.003942370414733887,
+    "median_ks_D": 0.03662109375,
+    "significant_bonferroni_05": 0,
+    "median_isolated_node_ratio": 2.4399918066337865,
+    "median_isolated_edge_ratio": 2.108567769250015
+  },
+  {
+    "graph": "cora",
+    "fanout": [
+      8,
+      2
+    ],
+    "context": "near",
+    "cells": 16,
+    "median_variance_ratio": 0.7461433243968114,
+    "median_max_mean_shift": 0.0009389817714691162,
+    "median_ks_D": 0.06982421875,
+    "significant_bonferroni_05": 6,
+    "median_isolated_node_ratio": 2.161996840352362,
+    "median_isolated_edge_ratio": 1.560563849926644
+  },
+  {
+    "graph": "cora",
+    "fanout": [
+      8,
+      2
+    ],
+    "context": "far",
+    "cells": 16,
+    "median_variance_ratio": 1.0197210978373228,
+    "median_max_mean_shift": 0.0009830892086029053,
+    "median_ks_D": 0.02978515625,
+    "significant_bonferroni_05": 0,
+    "median_isolated_node_ratio": 2.161996840352362,
+    "median_isolated_edge_ratio": 1.560563849926644
+  },
+  {
+    "graph": "cora",
+    "fanout": [
+      8,
+      2
+    ],
+    "context": "isolated_near",
+    "cells": 16,
+    "median_variance_ratio": 1.0185575243880631,
+    "median_max_mean_shift": 0.0009480081498622894,
+    "median_ks_D": 0.03369140625,
+    "significant_bonferroni_05": 0,
+    "median_isolated_node_ratio": 2.161996840352362,
+    "median_isolated_edge_ratio": 1.560563849926644
+  },
+  {
+    "graph": "cora",
+    "fanout": [
+      8,
+      2
+    ],
+    "context": "random32",
+    "cells": 16,
+    "median_variance_ratio": 1.0038030504384532,
+    "median_max_mean_shift": 0.0008202493190765381,
+    "median_ks_D": 0.03662109375,
+    "significant_bonferroni_05": 0,
+    "median_isolated_node_ratio": 2.161996840352362,
+    "median_isolated_edge_ratio": 1.560563849926644
+  },
+  {
+    "graph": "cora",
+    "fanout": [
+      4,
+      4
+    ],
+    "context": "near",
+    "cells": 16,
+    "median_variance_ratio": 1.009419567247329,
+    "median_max_mean_shift": 0.0027545392513275146,
+    "median_ks_D": 0.03466796875,
+    "significant_bonferroni_05": 0,
+    "median_isolated_node_ratio": 2.262556070284395,
+    "median_isolated_edge_ratio": 1.76832676304065
+  },
+  {
+    "graph": "cora",
+    "fanout": [
+      4,
+      4
+    ],
+    "context": "far",
+    "cells": 16,
+    "median_variance_ratio": 0.9677673896554797,
+    "median_max_mean_shift": 0.00216597318649292,
+    "median_ks_D": 0.03662109375,
+    "significant_bonferroni_05": 0,
+    "median_isolated_node_ratio": 2.262556070284395,
+    "median_isolated_edge_ratio": 1.76832676304065
+  },
+  {
+    "graph": "cora",
+    "fanout": [
+      4,
+      4
+    ],
+    "context": "isolated_near",
+    "cells": 16,
+    "median_variance_ratio": 0.9885783520289588,
+    "median_max_mean_shift": 0.0021314024925231934,
+    "median_ks_D": 0.03515625,
+    "significant_bonferroni_05": 0,
+    "median_isolated_node_ratio": 2.262556070284395,
+    "median_isolated_edge_ratio": 1.76832676304065
+  },
+  {
+    "graph": "cora",
+    "fanout": [
+      4,
+      4
+    ],
+    "context": "random32",
+    "cells": 16,
+    "median_variance_ratio": 0.9868129320083242,
+    "median_max_mean_shift": 0.0022523105144500732,
+    "median_ks_D": 0.0341796875,
+    "significant_bonferroni_05": 0,
+    "median_isolated_node_ratio": 2.262556070284395,
+    "median_isolated_edge_ratio": 1.76832676304065
+  },
+  {
+    "graph": "citeseer",
+    "fanout": [
+      2,
+      8
+    ],
+    "context": "near",
+    "cells": 16,
+    "median_variance_ratio": 1.0525072087117961,
+    "median_max_mean_shift": 0.0014879992231726646,
+    "median_ks_D": 0.04833984375,
+    "significant_bonferroni_05": 0,
+    "median_isolated_node_ratio": 2.3333734347346393,
+    "median_isolated_edge_ratio": 1.6402229032464155
+  },
+  {
+    "graph": "citeseer",
+    "fanout": [
+      2,
+      8
+    ],
+    "context": "far",
+    "cells": 16,
+    "median_variance_ratio": 0.9959152032779902,
+    "median_max_mean_shift": 0.0020900797098875046,
+    "median_ks_D": 0.03515625,
+    "significant_bonferroni_05": 0,
+    "median_isolated_node_ratio": 2.3333734347346393,
+    "median_isolated_edge_ratio": 1.6402229032464155
+  },
+  {
+    "graph": "citeseer",
+    "fanout": [
+      2,
+      8
+    ],
+    "context": "isolated_near",
+    "cells": 16,
+    "median_variance_ratio": 1.0120780681711092,
+    "median_max_mean_shift": 0.003551185131072998,
+    "median_ks_D": 0.03662109375,
+    "significant_bonferroni_05": 0,
+    "median_isolated_node_ratio": 2.3333734347346393,
+    "median_isolated_edge_ratio": 1.6402229032464155
+  },
+  {
+    "graph": "citeseer",
+    "fanout": [
+      2,
+      8
+    ],
+    "context": "random32",
+    "cells": 16,
+    "median_variance_ratio": 0.9745877961890381,
+    "median_max_mean_shift": 0.0033069252967834473,
+    "median_ks_D": 0.03955078125,
+    "significant_bonferroni_05": 0,
+    "median_isolated_node_ratio": 2.3333734347346393,
+    "median_isolated_edge_ratio": 1.6402229032464155
+  },
+  {
+    "graph": "citeseer",
+    "fanout": [
+      8,
+      2
+    ],
+    "context": "near",
+    "cells": 16,
+    "median_variance_ratio": 0.8717728155382116,
+    "median_max_mean_shift": 0.001153022050857544,
+    "median_ks_D": 0.0546875,
+    "significant_bonferroni_05": 2,
+    "median_isolated_node_ratio": 2.31270975375256,
+    "median_isolated_edge_ratio": 1.4955937976985663
+  },
+  {
+    "graph": "citeseer",
+    "fanout": [
+      8,
+      2
+    ],
+    "context": "far",
+    "cells": 16,
+    "median_variance_ratio": 1.0148545545918655,
+    "median_max_mean_shift": 0.0010334253311157227,
+    "median_ks_D": 0.0390625,
+    "significant_bonferroni_05": 0,
+    "median_isolated_node_ratio": 2.31270975375256,
+    "median_isolated_edge_ratio": 1.4955937976985663
+  },
+  {
+    "graph": "citeseer",
+    "fanout": [
+      8,
+      2
+    ],
+    "context": "isolated_near",
+    "cells": 16,
+    "median_variance_ratio": 0.9995151083582172,
+    "median_max_mean_shift": 0.0005502104759216309,
+    "median_ks_D": 0.03125,
+    "significant_bonferroni_05": 0,
+    "median_isolated_node_ratio": 2.31270975375256,
+    "median_isolated_edge_ratio": 1.4955937976985663
+  },
+  {
+    "graph": "citeseer",
+    "fanout": [
+      8,
+      2
+    ],
+    "context": "random32",
+    "cells": 16,
+    "median_variance_ratio": 1.0109291688359094,
+    "median_max_mean_shift": 0.000517234206199646,
+    "median_ks_D": 0.03759765625,
+    "significant_bonferroni_05": 0,
+    "median_isolated_node_ratio": 2.31270975375256,
+    "median_isolated_edge_ratio": 1.4955937976985663
+  },
+  {
+    "graph": "citeseer",
+    "fanout": [
+      4,
+      4
+    ],
+    "context": "near",
+    "cells": 16,
+    "median_variance_ratio": 1.0066909107285946,
+    "median_max_mean_shift": 0.001927882432937622,
+    "median_ks_D": 0.03857421875,
+    "significant_bonferroni_05": 0,
+    "median_isolated_node_ratio": 2.2992979174837993,
+    "median_isolated_edge_ratio": 1.5622714628662777
+  },
+  {
+    "graph": "citeseer",
+    "fanout": [
+      4,
+      4
+    ],
+    "context": "far",
+    "cells": 16,
+    "median_variance_ratio": 1.0068751520985066,
+    "median_max_mean_shift": 0.0008521229028701782,
+    "median_ks_D": 0.037109375,
+    "significant_bonferroni_05": 0,
+    "median_isolated_node_ratio": 2.2992979174837993,
+    "median_isolated_edge_ratio": 1.5622714628662777
+  },
+  {
+    "graph": "citeseer",
+    "fanout": [
+      4,
+      4
+    ],
+    "context": "isolated_near",
+    "cells": 16,
+    "median_variance_ratio": 1.0226578069635586,
+    "median_max_mean_shift": 0.001594245433807373,
+    "median_ks_D": 0.03759765625,
+    "significant_bonferroni_05": 0,
+    "median_isolated_node_ratio": 2.2992979174837993,
+    "median_isolated_edge_ratio": 1.5622714628662777
+  },
+  {
+    "graph": "citeseer",
+    "fanout": [
+      4,
+      4
+    ],
+    "context": "random32",
+    "cells": 16,
+    "median_variance_ratio": 0.9907366248943819,
+    "median_max_mean_shift": 0.0010478794574737549,
+    "median_ks_D": 0.0341796875,
+    "significant_bonferroni_05": 0,
+    "median_isolated_node_ratio": 2.2992979174837993,
+    "median_isolated_edge_ratio": 1.5622714628662777
+  }
+]

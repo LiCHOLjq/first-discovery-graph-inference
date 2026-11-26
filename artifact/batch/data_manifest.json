@@ -1,0 +1,26 @@
+[
+  {
+    "name": "cora",
+    "nodes": 2708,
+    "directed_arcs": 10556,
+    "feature_dim": 1433,
+    "features": "original normalized bag-of-words features",
+    "data_sha256": "0d4ed463d1627bb7f3e8420effe8f5545fd492ae8f88dab44ce86cee7b26d7e8"
+  },
+  {
+    "name": "citeseer",
+    "nodes": 3312,
+    "directed_arcs": 9072,
+    "feature_dim": 3703,
+    "features": "original normalized bag-of-words features",
+    "data_sha256": "b02ee7b5d83130f8fd45b59017a76fdae3e998629a1904c2c5e07343a9664685"
+  },
+  {
+    "name": "enron",
+    "nodes": 36692,
+    "directed_arcs": 367662,
+    "feature_dim": 128,
+    "features": "synthetic seeded Gaussian features; real topology; no accuracy claim",
+    "data_sha256": "55cfead79b1f0161786179a48796c2a119bd7026a246238b257b6be9d8b69b68"
+  }
+]

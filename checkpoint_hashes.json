@@ -1,0 +1,8 @@
+{
+  "prior/round2/results/citeseer_107_model.pt": "868967e779569a5e7a45e337cd46a94838437537dc6b18745900f94b2f44bfb9",
+  "prior/round2/results/citeseer_211_model.pt": "fabaf8f3ee0d74a46083053a5972379ef0758c08758fecce6a52ed13c5d42975",
+  "prior/round2/results/cora_107_model.pt": "80f1b33ac6805ea9c83dd0cf28fe047beabe30ba9cd3a296596d0f6ccfcbeff2",
+  "prior/round2/results/cora_211_model.pt": "e08a2f748e9f616d87015fa58f678637c6b494b520ba4d2a4c27e2adbc493260",
+  "audit/amazon_107.pt": "2f85a507820350850106a1b2be1bb59d73050cb43f7170b94c8333605e257c83",
+  "audit/amazon_211.pt": "f57af9f3b559d6d6c716b61b6733bd3fe7f1f8fd37dfa7c797b9f5c712ed9e02"
+}

@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+artifact/inputs/
+artifact/**/inputs/
+artifact/revision/reuse/data/
+artifact/revision/reuse/raw/
+artifact/revision/reuse/logs/
+artifact/audit/amazon_verified.npz
+*.pt
+*.log
+replay-output/

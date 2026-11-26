@@ -1,0 +1,19 @@
+{
+  "python": "3.12.3",
+  "torch": "2.7.1+cpu",
+  "numpy": "2.5.4",
+  "torch_threads": 1,
+  "affinity": [
+    2,
+    3
+  ],
+  "cpu": "x86_64",
+  "tiny_max_abs_error": 0.0,
+  "code_sha256": "5e56e043bb3dd85be04b6de2889c4226f150431c1c90a431505f16c805ef484b",
+  "arguments": {
+    "datasets": "cora,citeseer,enron",
+    "replicates": 5,
+    "timings": 3,
+    "pilot": false
+  }
+}

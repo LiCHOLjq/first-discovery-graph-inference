@@ -1,0 +1,49 @@
+{
+  "torch": "2.7.1+cpu",
+  "pyg_lib": "0.5.0+pt27cpu",
+  "pyg": "2.7.0",
+  "rows": [
+    {
+      "seeds": [
+        0
+      ],
+      "disjoint": false,
+      "draws": 1024,
+      "mean": 0.0,
+      "ones": 0,
+      "zeros": 1024
+    },
+    {
+      "seeds": [
+        0
+      ],
+      "disjoint": true,
+      "draws": 1024,
+      "mean": 0.0,
+      "ones": 0,
+      "zeros": 1024
+    },
+    {
+      "seeds": [
+        0,
+        1
+      ],
+      "disjoint": false,
+      "draws": 1024,
+      "mean": 0.4951171875,
+      "ones": 507,
+      "zeros": 517
+    },
+    {
+      "seeds": [
+        0,
+        1
+      ],
+      "disjoint": true,
+      "draws": 1024,
+      "mean": 0.0,
+      "ones": 0,
+      "zeros": 1024
+    }
+  ]
+}

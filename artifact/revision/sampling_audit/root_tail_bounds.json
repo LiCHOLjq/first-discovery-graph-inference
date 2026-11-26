@@ -1,0 +1,677 @@
+{
+  "scope": "Post-outcome exploratory conservative bound applied to all 48 root/schedule/workload contrasts; no root selection. Family simultaneous coverage >=.95 under the declared simulator.",
+  "rows": [
+    {
+      "root": 477,
+      "fanout": [
+        8,
+        2
+      ],
+      "law": "uniform",
+      "mean": 2.47417967439321e-05,
+      "simultaneous_hoeffding_ci": [
+        -0.0017168020336927965,
+        0.0017662856271806607
+      ],
+      "beyond_one_percentage_point": false
+    },
+    {
+      "root": 477,
+      "fanout": [
+        8,
+        2
+      ],
+      "law": "neighbor_enriched",
+      "mean": -0.0009005138600842963,
+      "simultaneous_hoeffding_ci": [
+        -0.014680086360009604,
+        0.012879058639841012
+      ],
+      "beyond_one_percentage_point": false
+    },
+    {
+      "root": 477,
+      "fanout": [
+        2,
+        8
+      ],
+      "law": "uniform",
+      "mean": -6.056119932768879e-05,
+      "simultaneous_hoeffding_ci": [
+        -0.0005092797622584267,
+        0.00038815736360304907
+      ],
+      "beyond_one_percentage_point": false
+    },
+    {
+      "root": 477,
+      "fanout": [
+        2,
+        8
+      ],
+      "law": "neighbor_enriched",
+      "mean": -0.0009896635534695892,
+      "simultaneous_hoeffding_ci": [
+        -0.004636845116007787,
+        0.0026575180090686094
+      ],
+      "beyond_one_percentage_point": false
+    },
+    {
+      "root": 560,
+      "fanout": [
+        8,
+        2
+      ],
+      "law": "uniform",
+      "mean": -0.0007709622427045038,
+      "simultaneous_hoeffding_ci": [
+        -0.002257730975357725,
+        0.0007158064899487174
+      ],
+      "beyond_one_percentage_point": false
+    },
+    {
+      "root": 560,
+      "fanout": [
+        8,
+        2
+      ],
+      "law": "neighbor_enriched",
+      "mean": -0.010753484859570709,
+      "simultaneous_hoeffding_ci": [
+        -0.02604488325245671,
+        0.004537913533315292
+      ],
+      "beyond_one_percentage_point": false
+    },
+    {
+      "root": 560,
+      "fanout": [
+        2,
+        8
+      ],
+      "law": "uniform",
+      "mean": 4.43929054678259e-05,
+      "simultaneous_hoeffding_ci": [
+        -0.0003366754554273317,
+        0.0004254612663629835
+      ],
+      "beyond_one_percentage_point": false
+    },
+    {
+      "root": 560,
+      "fanout": [
+        2,
+        8
+      ],
+      "law": "neighbor_enriched",
+      "mean": 0.0013159970955309921,
+      "simultaneous_hoeffding_ci": [
+        -0.002694019086153965,
+        0.005326013277215949
+      ],
+      "beyond_one_percentage_point": false
+    },
+    {
+      "root": 1123,
+      "fanout": [
+        8,
+        2
+      ],
+      "law": "uniform",
+      "mean": -0.00020420006681118685,
+      "simultaneous_hoeffding_ci": [
+        -0.0018951865199842988,
+        0.001486786386361925
+      ],
+      "beyond_one_percentage_point": false
+    },
+    {
+      "root": 1123,
+      "fanout": [
+        8,
+        2
+      ],
+      "law": "neighbor_enriched",
+      "mean": -0.0028533529272210304,
+      "simultaneous_hoeffding_ci": [
+        -0.02016748305776715,
+        0.014460777203325089
+      ],
+      "beyond_one_percentage_point": false
+    },
+    {
+      "root": 1123,
+      "fanout": [
+        2,
+        8
+      ],
+      "law": "uniform",
+      "mean": -3.709715707345674e-06,
+      "simultaneous_hoeffding_ci": [
+        -0.0004389133894520281,
+        0.00043149395803733677
+      ],
+      "beyond_one_percentage_point": false
+    },
+    {
+      "root": 1123,
+      "fanout": [
+        2,
+        8
+      ],
+      "law": "neighbor_enriched",
+      "mean": -3.251070396106004e-05,
+      "simultaneous_hoeffding_ci": [
+        -0.004609285502697109,
+        0.004544264094774989
+      ],
+      "beyond_one_percentage_point": false
+    },
+    {
+      "root": 289,
+      "fanout": [
+        8,
+        2
+      ],
+      "law": "uniform",
+      "mean": -0.001807449850753035,
+      "simultaneous_hoeffding_ci": [
+        -0.0037006658129806144,
+        8.576611147454458e-05
+      ],
+      "beyond_one_percentage_point": false
+    },
+    {
+      "root": 289,
+      "fanout": [
+        8,
+        2
+      ],
+      "law": "neighbor_enriched",
+      "mean": -0.02191162109375,
+      "simultaneous_hoeffding_ci": [
+        -0.04339255897935406,
+        -0.00043068320814593913
+      ],
+      "beyond_one_percentage_point": false
+    },
+    {
+      "root": 289,
+      "fanout": [
+        2,
+        8
+      ],
+      "law": "uniform",
+      "mean": 0.00106417878058232,
+      "simultaneous_hoeffding_ci": [
+        0.0005749155500934158,
+        0.0015534420110712242
+      ],
+      "beyond_one_percentage_point": false
+    },
+    {
+      "root": 289,
+      "fanout": [
+        2,
+        8
+      ],
+      "law": "neighbor_enriched",
+      "mean": 0.012811321910491358,
+      "simultaneous_hoeffding_ci": [
+        0.0070857805012449855,
+        0.01853686331973773
+      ],
+      "beyond_one_percentage_point": false
+    },
+    {
+      "root": 2658,
+      "fanout": [
+        8,
+        2
+      ],
+      "law": "uniform",
+      "mean": -0.003296451969749541,
+      "simultaneous_hoeffding_ci": [
+        -0.004962159734290844,
+        -0.0016307442052082375
+      ],
+      "beyond_one_percentage_point": false
+    },
+    {
+      "root": 2658,
+      "fanout": [
+        8,
+        2
+      ],
+      "law": "neighbor_enriched",
+      "mean": -0.033008235426450316,
+      "simultaneous_hoeffding_ci": [
+        -0.05200584794456749,
+        -0.014010622908333149
+      ],
+      "beyond_one_percentage_point": true
+    },
+    {
+      "root": 2658,
+      "fanout": [
+        2,
+        8
+      ],
+      "law": "uniform",
+      "mean": -0.00011199818213634971,
+      "simultaneous_hoeffding_ci": [
+        -0.0005404444112880045,
+        0.000316448047015305
+      ],
+      "beyond_one_percentage_point": false
+    },
+    {
+      "root": 2658,
+      "fanout": [
+        2,
+        8
+      ],
+      "law": "neighbor_enriched",
+      "mean": -0.0011191452979263685,
+      "simultaneous_hoeffding_ci": [
+        -0.006136675510376917,
+        0.00389838491452418
+      ],
+      "beyond_one_percentage_point": false
+    },
+    {
+      "root": 173,
+      "fanout": [
+        8,
+        2
+      ],
+      "law": "uniform",
+      "mean": 0.0,
+      "simultaneous_hoeffding_ci": [
+        -0.0016657077645413033,
+        0.0016657077645413033
+      ],
+      "beyond_one_percentage_point": false
+    },
+    {
+      "root": 173,
+      "fanout": [
+        8,
+        2
+      ],
+      "law": "neighbor_enriched",
+      "mean": 0.0,
+      "simultaneous_hoeffding_ci": [
+        -0.018997612518117168,
+        0.018997612518117168
+      ],
+      "beyond_one_percentage_point": false
+    },
+    {
+      "root": 173,
+      "fanout": [
+        2,
+        8
+      ],
+      "law": "uniform",
+      "mean": 0.0002197355638653383,
+      "simultaneous_hoeffding_ci": [
+        -0.0002087106652863164,
+        0.0006481817930169931
+      ],
+      "beyond_one_percentage_point": false
+    },
+    {
+      "root": 173,
+      "fanout": [
+        2,
+        8
+      ],
+      "law": "neighbor_enriched",
+      "mean": 0.0027301442618203765,
+      "simultaneous_hoeffding_ci": [
+        -0.002287385950630172,
+        0.007747674474270925
+      ],
+      "beyond_one_percentage_point": false
+    },
+    {
+      "root": 102,
+      "fanout": [
+        8,
+        2
+      ],
+      "law": "uniform",
+      "mean": -0.0012376485141270706,
+      "simultaneous_hoeffding_ci": [
+        -0.002903356278668374,
+        0.0004280592504142327
+      ],
+      "beyond_one_percentage_point": false
+    },
+    {
+      "root": 102,
+      "fanout": [
+        8,
+        2
+      ],
+      "law": "neighbor_enriched",
+      "mean": -0.01416952052239282,
+      "simultaneous_hoeffding_ci": [
+        -0.033167133040509986,
+        0.004828091995724348
+      ],
+      "beyond_one_percentage_point": false
+    },
+    {
+      "root": 102,
+      "fanout": [
+        2,
+        8
+      ],
+      "law": "uniform",
+      "mean": 0.0011443292522627041,
+      "simultaneous_hoeffding_ci": [
+        0.0007158830231110494,
+        0.001572775481414359
+      ],
+      "beyond_one_percentage_point": false
+    },
+    {
+      "root": 102,
+      "fanout": [
+        2,
+        8
+      ],
+      "law": "neighbor_enriched",
+      "mean": 0.013515283343110775,
+      "simultaneous_hoeffding_ci": [
+        0.008497753130660226,
+        0.018532813555561325
+      ],
+      "beyond_one_percentage_point": false
+    },
+    {
+      "root": 1498,
+      "fanout": [
+        8,
+        2
+      ],
+      "law": "uniform",
+      "mean": -0.00020991598538782212,
+      "simultaneous_hoeffding_ci": [
+        -0.0017987032050525602,
+        0.001378871234276916
+      ],
+      "beyond_one_percentage_point": false
+    },
+    {
+      "root": 1498,
+      "fanout": [
+        8,
+        2
+      ],
+      "law": "neighbor_enriched",
+      "mean": -0.0029023533875338643,
+      "simultaneous_hoeffding_ci": [
+        -0.015513031785131885,
+        0.009708325010064156
+      ],
+      "beyond_one_percentage_point": false
+    },
+    {
+      "root": 1498,
+      "fanout": [
+        2,
+        8
+      ],
+      "law": "uniform",
+      "mean": 9.741085729646638e-05,
+      "simultaneous_hoeffding_ci": [
+        -0.00031072171656412165,
+        0.0005055434311570544
+      ],
+      "beyond_one_percentage_point": false
+    },
+    {
+      "root": 1498,
+      "fanout": [
+        2,
+        8
+      ],
+      "law": "neighbor_enriched",
+      "mean": 0.0011315859325233745,
+      "simultaneous_hoeffding_ci": [
+        -0.0021872017714563777,
+        0.004450373636503127
+      ],
+      "beyond_one_percentage_point": false
+    },
+    {
+      "root": 71,
+      "fanout": [
+        8,
+        2
+      ],
+      "law": "uniform",
+      "mean": -0.0020966665076798943,
+      "simultaneous_hoeffding_ci": [
+        -0.0037623742722211976,
+        -0.000430958743138591
+      ],
+      "beyond_one_percentage_point": false
+    },
+    {
+      "root": 71,
+      "fanout": [
+        8,
+        2
+      ],
+      "law": "neighbor_enriched",
+      "mean": -0.026557729893399107,
+      "simultaneous_hoeffding_ci": [
+        -0.04555534241151628,
+        -0.007560117375281939
+      ],
+      "beyond_one_percentage_point": false
+    },
+    {
+      "root": 71,
+      "fanout": [
+        2,
+        8
+      ],
+      "law": "uniform",
+      "mean": -0.0006646848635483366,
+      "simultaneous_hoeffding_ci": [
+        -0.0010931310926999914,
+        -0.00023623863439668189
+      ],
+      "beyond_one_percentage_point": false
+    },
+    {
+      "root": 71,
+      "fanout": [
+        2,
+        8
+      ],
+      "law": "neighbor_enriched",
+      "mean": -0.007734220689491144,
+      "simultaneous_hoeffding_ci": [
+        -0.012751750901941692,
+        -0.0027166904770405953
+      ],
+      "beyond_one_percentage_point": false
+    },
+    {
+      "root": 41,
+      "fanout": [
+        8,
+        2
+      ],
+      "law": "uniform",
+      "mean": 0.0,
+      "simultaneous_hoeffding_ci": [
+        -0.00136846085354624,
+        0.00136846085354624
+      ],
+      "beyond_one_percentage_point": false
+    },
+    {
+      "root": 41,
+      "fanout": [
+        8,
+        2
+      ],
+      "law": "neighbor_enriched",
+      "mean": 0.0,
+      "simultaneous_hoeffding_ci": [
+        -0.009540379461322746,
+        0.009540379461322746
+      ],
+      "beyond_one_percentage_point": false
+    },
+    {
+      "root": 41,
+      "fanout": [
+        2,
+        8
+      ],
+      "law": "uniform",
+      "mean": 4.724754011879973e-05,
+      "simultaneous_hoeffding_ci": [
+        -0.00030282558490973805,
+        0.0003973206651473375
+      ],
+      "beyond_one_percentage_point": false
+    },
+    {
+      "root": 41,
+      "fanout": [
+        2,
+        8
+      ],
+      "law": "neighbor_enriched",
+      "mean": 0.00040326455017143014,
+      "simultaneous_hoeffding_ci": [
+        -0.0020866725085758875,
+        0.0028932016089187476
+      ],
+      "beyond_one_percentage_point": false
+    },
+    {
+      "root": 492,
+      "fanout": [
+        8,
+        2
+      ],
+      "law": "uniform",
+      "mean": -0.00017751739605610165,
+      "simultaneous_hoeffding_ci": [
+        -0.0020707333582836813,
+        0.0017156985661714778
+      ],
+      "beyond_one_percentage_point": false
+    },
+    {
+      "root": 492,
+      "fanout": [
+        8,
+        2
+      ],
+      "law": "neighbor_enriched",
+      "mean": -0.0010418240396665853,
+      "simultaneous_hoeffding_ci": [
+        -0.020339897356229434,
+        0.01825624927689626
+      ],
+      "beyond_one_percentage_point": false
+    },
+    {
+      "root": 492,
+      "fanout": [
+        2,
+        8
+      ],
+      "law": "uniform",
+      "mean": -0.000255097068892039,
+      "simultaneous_hoeffding_ci": [
+        -0.0007443602993809432,
+        0.00023416616159686518
+      ],
+      "beyond_one_percentage_point": false
+    },
+    {
+      "root": 492,
+      "fanout": [
+        2,
+        8
+      ],
+      "law": "neighbor_enriched",
+      "mean": -0.002264598863340004,
+      "simultaneous_hoeffding_ci": [
+        -0.007406607069758314,
+        0.0028774093430783054
+      ],
+      "beyond_one_percentage_point": false
+    },
+    {
+      "root": 1259,
+      "fanout": [
+        8,
+        2
+      ],
+      "law": "uniform",
+      "mean": 9.849650281480778e-05,
+      "simultaneous_hoeffding_ci": [
+        -0.001592489950358304,
+        0.0017894829559879197
+      ],
+      "beyond_one_percentage_point": false
+    },
+    {
+      "root": 1259,
+      "fanout": [
+        8,
+        2
+      ],
+      "law": "neighbor_enriched",
+      "mean": 0.0009347190623655101,
+      "simultaneous_hoeffding_ci": [
+        -0.01637941106818061,
+        0.01824884919291163
+      ],
+      "beyond_one_percentage_point": false
+    },
+    {
+      "root": 1259,
+      "fanout": [
+        2,
+        8
+      ],
+      "law": "uniform",
+      "mean": -0.0004964836188330959,
+      "simultaneous_hoeffding_ci": [
+        -0.0009316872925777784,
+        -6.127994508841347e-05
+      ],
+      "beyond_one_percentage_point": false
+    },
+    {
+      "root": 1259,
+      "fanout": [
+        2,
+        8
+      ],
+      "law": "neighbor_enriched",
+      "mean": -0.004518987850587346,
+      "simultaneous_hoeffding_ci": [
+        -0.009095762649323394,
+        5.778694814870342e-05
+      ],
+      "beyond_one_percentage_point": false
+    }
+  ]
+}

@@ -1,0 +1,1802 @@
+[
+  {
+    "dataset": "cora",
+    "batch_kind": "random",
+    "k0": 2,
+    "k1": 8,
+    "replicate": 0,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "count_key"
+  },
+  {
+    "dataset": "cora",
+    "batch_kind": "random",
+    "k0": 2,
+    "k1": 8,
+    "replicate": 0,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "disjoint_cache"
+  },
+  {
+    "dataset": "cora",
+    "batch_kind": "random",
+    "k0": 2,
+    "k1": 8,
+    "replicate": 0,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "generic_cse"
+  },
+  {
+    "dataset": "enron",
+    "batch_kind": "random",
+    "k0": 8,
+    "k1": 2,
+    "replicate": 3,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "count_key"
+  },
+  {
+    "dataset": "enron",
+    "batch_kind": "random",
+    "k0": 8,
+    "k1": 2,
+    "replicate": 3,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "disjoint_cache"
+  },
+  {
+    "dataset": "enron",
+    "batch_kind": "random",
+    "k0": 8,
+    "k1": 2,
+    "replicate": 3,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "generic_cse"
+  },
+  {
+    "dataset": "cora",
+    "batch_kind": "random",
+    "k0": 2,
+    "k1": 8,
+    "replicate": 1,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "generic_cse"
+  },
+  {
+    "dataset": "cora",
+    "batch_kind": "random",
+    "k0": 2,
+    "k1": 8,
+    "replicate": 1,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "disjoint_cache"
+  },
+  {
+    "dataset": "cora",
+    "batch_kind": "random",
+    "k0": 2,
+    "k1": 8,
+    "replicate": 1,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "count_key"
+  },
+  {
+    "dataset": "citeseer",
+    "batch_kind": "local",
+    "k0": 2,
+    "k1": 8,
+    "replicate": 0,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "disjoint_cache"
+  },
+  {
+    "dataset": "citeseer",
+    "batch_kind": "local",
+    "k0": 2,
+    "k1": 8,
+    "replicate": 0,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "count_key"
+  },
+  {
+    "dataset": "citeseer",
+    "batch_kind": "local",
+    "k0": 2,
+    "k1": 8,
+    "replicate": 0,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "generic_cse"
+  },
+  {
+    "dataset": "citeseer",
+    "batch_kind": "local",
+    "k0": 8,
+    "k1": 2,
+    "replicate": 3,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "generic_cse"
+  },
+  {
+    "dataset": "citeseer",
+    "batch_kind": "local",
+    "k0": 8,
+    "k1": 2,
+    "replicate": 3,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "disjoint_cache"
+  },
+  {
+    "dataset": "citeseer",
+    "batch_kind": "local",
+    "k0": 8,
+    "k1": 2,
+    "replicate": 3,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "count_key"
+  },
+  {
+    "dataset": "citeseer",
+    "batch_kind": "random",
+    "k0": 2,
+    "k1": 8,
+    "replicate": 3,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "disjoint_cache"
+  },
+  {
+    "dataset": "citeseer",
+    "batch_kind": "random",
+    "k0": 2,
+    "k1": 8,
+    "replicate": 3,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "count_key"
+  },
+  {
+    "dataset": "citeseer",
+    "batch_kind": "random",
+    "k0": 2,
+    "k1": 8,
+    "replicate": 3,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "generic_cse"
+  },
+  {
+    "dataset": "cora",
+    "batch_kind": "random",
+    "k0": 8,
+    "k1": 2,
+    "replicate": 1,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "count_key"
+  },
+  {
+    "dataset": "cora",
+    "batch_kind": "random",
+    "k0": 8,
+    "k1": 2,
+    "replicate": 1,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "disjoint_cache"
+  },
+  {
+    "dataset": "cora",
+    "batch_kind": "random",
+    "k0": 8,
+    "k1": 2,
+    "replicate": 1,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "generic_cse"
+  },
+  {
+    "dataset": "citeseer",
+    "batch_kind": "local",
+    "k0": 2,
+    "k1": 8,
+    "replicate": 2,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "disjoint_cache"
+  },
+  {
+    "dataset": "citeseer",
+    "batch_kind": "local",
+    "k0": 2,
+    "k1": 8,
+    "replicate": 2,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "count_key"
+  },
+  {
+    "dataset": "citeseer",
+    "batch_kind": "local",
+    "k0": 2,
+    "k1": 8,
+    "replicate": 2,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "generic_cse"
+  },
+  {
+    "dataset": "citeseer",
+    "batch_kind": "random",
+    "k0": 8,
+    "k1": 2,
+    "replicate": 2,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "disjoint_cache"
+  },
+  {
+    "dataset": "citeseer",
+    "batch_kind": "random",
+    "k0": 8,
+    "k1": 2,
+    "replicate": 2,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "count_key"
+  },
+  {
+    "dataset": "citeseer",
+    "batch_kind": "random",
+    "k0": 8,
+    "k1": 2,
+    "replicate": 2,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "generic_cse"
+  },
+  {
+    "dataset": "cora",
+    "batch_kind": "random",
+    "k0": 8,
+    "k1": 2,
+    "replicate": 0,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "count_key"
+  },
+  {
+    "dataset": "cora",
+    "batch_kind": "random",
+    "k0": 8,
+    "k1": 2,
+    "replicate": 0,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "disjoint_cache"
+  },
+  {
+    "dataset": "cora",
+    "batch_kind": "random",
+    "k0": 8,
+    "k1": 2,
+    "replicate": 0,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "generic_cse"
+  },
+  {
+    "dataset": "cora",
+    "batch_kind": "random",
+    "k0": 8,
+    "k1": 2,
+    "replicate": 2,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "disjoint_cache"
+  },
+  {
+    "dataset": "cora",
+    "batch_kind": "random",
+    "k0": 8,
+    "k1": 2,
+    "replicate": 2,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "generic_cse"
+  },
+  {
+    "dataset": "cora",
+    "batch_kind": "random",
+    "k0": 8,
+    "k1": 2,
+    "replicate": 2,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "count_key"
+  },
+  {
+    "dataset": "citeseer",
+    "batch_kind": "local",
+    "k0": 8,
+    "k1": 2,
+    "replicate": 0,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "generic_cse"
+  },
+  {
+    "dataset": "citeseer",
+    "batch_kind": "local",
+    "k0": 8,
+    "k1": 2,
+    "replicate": 0,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "count_key"
+  },
+  {
+    "dataset": "citeseer",
+    "batch_kind": "local",
+    "k0": 8,
+    "k1": 2,
+    "replicate": 0,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "disjoint_cache"
+  },
+  {
+    "dataset": "cora",
+    "batch_kind": "local",
+    "k0": 2,
+    "k1": 8,
+    "replicate": 3,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "generic_cse"
+  },
+  {
+    "dataset": "cora",
+    "batch_kind": "local",
+    "k0": 2,
+    "k1": 8,
+    "replicate": 3,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "disjoint_cache"
+  },
+  {
+    "dataset": "cora",
+    "batch_kind": "local",
+    "k0": 2,
+    "k1": 8,
+    "replicate": 3,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "count_key"
+  },
+  {
+    "dataset": "cora",
+    "batch_kind": "local",
+    "k0": 2,
+    "k1": 8,
+    "replicate": 4,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "generic_cse"
+  },
+  {
+    "dataset": "cora",
+    "batch_kind": "local",
+    "k0": 2,
+    "k1": 8,
+    "replicate": 4,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "count_key"
+  },
+  {
+    "dataset": "cora",
+    "batch_kind": "local",
+    "k0": 2,
+    "k1": 8,
+    "replicate": 4,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "disjoint_cache"
+  },
+  {
+    "dataset": "enron",
+    "batch_kind": "local",
+    "k0": 2,
+    "k1": 8,
+    "replicate": 4,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "disjoint_cache"
+  },
+  {
+    "dataset": "enron",
+    "batch_kind": "local",
+    "k0": 2,
+    "k1": 8,
+    "replicate": 4,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "generic_cse"
+  },
+  {
+    "dataset": "enron",
+    "batch_kind": "local",
+    "k0": 2,
+    "k1": 8,
+    "replicate": 4,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "count_key"
+  },
+  {
+    "dataset": "cora",
+    "batch_kind": "random",
+    "k0": 2,
+    "k1": 8,
+    "replicate": 3,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "generic_cse"
+  },
+  {
+    "dataset": "cora",
+    "batch_kind": "random",
+    "k0": 2,
+    "k1": 8,
+    "replicate": 3,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "disjoint_cache"
+  },
+  {
+    "dataset": "cora",
+    "batch_kind": "random",
+    "k0": 2,
+    "k1": 8,
+    "replicate": 3,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "count_key"
+  },
+  {
+    "dataset": "enron",
+    "batch_kind": "random",
+    "k0": 2,
+    "k1": 8,
+    "replicate": 2,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "generic_cse"
+  },
+  {
+    "dataset": "enron",
+    "batch_kind": "random",
+    "k0": 2,
+    "k1": 8,
+    "replicate": 2,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "count_key"
+  },
+  {
+    "dataset": "enron",
+    "batch_kind": "random",
+    "k0": 2,
+    "k1": 8,
+    "replicate": 2,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "disjoint_cache"
+  },
+  {
+    "dataset": "cora",
+    "batch_kind": "random",
+    "k0": 8,
+    "k1": 2,
+    "replicate": 3,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "generic_cse"
+  },
+  {
+    "dataset": "cora",
+    "batch_kind": "random",
+    "k0": 8,
+    "k1": 2,
+    "replicate": 3,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "count_key"
+  },
+  {
+    "dataset": "cora",
+    "batch_kind": "random",
+    "k0": 8,
+    "k1": 2,
+    "replicate": 3,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "disjoint_cache"
+  },
+  {
+    "dataset": "citeseer",
+    "batch_kind": "random",
+    "k0": 8,
+    "k1": 2,
+    "replicate": 4,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "disjoint_cache"
+  },
+  {
+    "dataset": "citeseer",
+    "batch_kind": "random",
+    "k0": 8,
+    "k1": 2,
+    "replicate": 4,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "count_key"
+  },
+  {
+    "dataset": "citeseer",
+    "batch_kind": "random",
+    "k0": 8,
+    "k1": 2,
+    "replicate": 4,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "generic_cse"
+  },
+  {
+    "dataset": "citeseer",
+    "batch_kind": "local",
+    "k0": 2,
+    "k1": 8,
+    "replicate": 3,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "count_key"
+  },
+  {
+    "dataset": "citeseer",
+    "batch_kind": "local",
+    "k0": 2,
+    "k1": 8,
+    "replicate": 3,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "generic_cse"
+  },
+  {
+    "dataset": "citeseer",
+    "batch_kind": "local",
+    "k0": 2,
+    "k1": 8,
+    "replicate": 3,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "disjoint_cache"
+  },
+  {
+    "dataset": "cora",
+    "batch_kind": "random",
+    "k0": 2,
+    "k1": 8,
+    "replicate": 2,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "disjoint_cache"
+  },
+  {
+    "dataset": "cora",
+    "batch_kind": "random",
+    "k0": 2,
+    "k1": 8,
+    "replicate": 2,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "generic_cse"
+  },
+  {
+    "dataset": "cora",
+    "batch_kind": "random",
+    "k0": 2,
+    "k1": 8,
+    "replicate": 2,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "count_key"
+  },
+  {
+    "dataset": "enron",
+    "batch_kind": "local",
+    "k0": 2,
+    "k1": 8,
+    "replicate": 2,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "count_key"
+  },
+  {
+    "dataset": "enron",
+    "batch_kind": "local",
+    "k0": 2,
+    "k1": 8,
+    "replicate": 2,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "generic_cse"
+  },
+  {
+    "dataset": "enron",
+    "batch_kind": "local",
+    "k0": 2,
+    "k1": 8,
+    "replicate": 2,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "disjoint_cache"
+  },
+  {
+    "dataset": "enron",
+    "batch_kind": "random",
+    "k0": 2,
+    "k1": 8,
+    "replicate": 3,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "count_key"
+  },
+  {
+    "dataset": "enron",
+    "batch_kind": "random",
+    "k0": 2,
+    "k1": 8,
+    "replicate": 3,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "generic_cse"
+  },
+  {
+    "dataset": "enron",
+    "batch_kind": "random",
+    "k0": 2,
+    "k1": 8,
+    "replicate": 3,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "disjoint_cache"
+  },
+  {
+    "dataset": "enron",
+    "batch_kind": "local",
+    "k0": 2,
+    "k1": 8,
+    "replicate": 0,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "disjoint_cache"
+  },
+  {
+    "dataset": "enron",
+    "batch_kind": "local",
+    "k0": 2,
+    "k1": 8,
+    "replicate": 0,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "count_key"
+  },
+  {
+    "dataset": "enron",
+    "batch_kind": "local",
+    "k0": 2,
+    "k1": 8,
+    "replicate": 0,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "generic_cse"
+  },
+  {
+    "dataset": "enron",
+    "batch_kind": "random",
+    "k0": 8,
+    "k1": 2,
+    "replicate": 0,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "count_key"
+  },
+  {
+    "dataset": "enron",
+    "batch_kind": "random",
+    "k0": 8,
+    "k1": 2,
+    "replicate": 0,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "generic_cse"
+  },
+  {
+    "dataset": "enron",
+    "batch_kind": "random",
+    "k0": 8,
+    "k1": 2,
+    "replicate": 0,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "disjoint_cache"
+  },
+  {
+    "dataset": "cora",
+    "batch_kind": "local",
+    "k0": 2,
+    "k1": 8,
+    "replicate": 0,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "disjoint_cache"
+  },
+  {
+    "dataset": "cora",
+    "batch_kind": "local",
+    "k0": 2,
+    "k1": 8,
+    "replicate": 0,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "count_key"
+  },
+  {
+    "dataset": "cora",
+    "batch_kind": "local",
+    "k0": 2,
+    "k1": 8,
+    "replicate": 0,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "generic_cse"
+  },
+  {
+    "dataset": "enron",
+    "batch_kind": "local",
+    "k0": 8,
+    "k1": 2,
+    "replicate": 2,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "disjoint_cache"
+  },
+  {
+    "dataset": "enron",
+    "batch_kind": "local",
+    "k0": 8,
+    "k1": 2,
+    "replicate": 2,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "generic_cse"
+  },
+  {
+    "dataset": "enron",
+    "batch_kind": "local",
+    "k0": 8,
+    "k1": 2,
+    "replicate": 2,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "count_key"
+  },
+  {
+    "dataset": "enron",
+    "batch_kind": "random",
+    "k0": 2,
+    "k1": 8,
+    "replicate": 4,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "generic_cse"
+  },
+  {
+    "dataset": "enron",
+    "batch_kind": "random",
+    "k0": 2,
+    "k1": 8,
+    "replicate": 4,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "count_key"
+  },
+  {
+    "dataset": "enron",
+    "batch_kind": "random",
+    "k0": 2,
+    "k1": 8,
+    "replicate": 4,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "disjoint_cache"
+  },
+  {
+    "dataset": "citeseer",
+    "batch_kind": "local",
+    "k0": 8,
+    "k1": 2,
+    "replicate": 2,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "disjoint_cache"
+  },
+  {
+    "dataset": "citeseer",
+    "batch_kind": "local",
+    "k0": 8,
+    "k1": 2,
+    "replicate": 2,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "count_key"
+  },
+  {
+    "dataset": "citeseer",
+    "batch_kind": "local",
+    "k0": 8,
+    "k1": 2,
+    "replicate": 2,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "generic_cse"
+  },
+  {
+    "dataset": "enron",
+    "batch_kind": "random",
+    "k0": 8,
+    "k1": 2,
+    "replicate": 1,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "disjoint_cache"
+  },
+  {
+    "dataset": "enron",
+    "batch_kind": "random",
+    "k0": 8,
+    "k1": 2,
+    "replicate": 1,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "generic_cse"
+  },
+  {
+    "dataset": "enron",
+    "batch_kind": "random",
+    "k0": 8,
+    "k1": 2,
+    "replicate": 1,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "count_key"
+  },
+  {
+    "dataset": "citeseer",
+    "batch_kind": "local",
+    "k0": 2,
+    "k1": 8,
+    "replicate": 1,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "generic_cse"
+  },
+  {
+    "dataset": "citeseer",
+    "batch_kind": "local",
+    "k0": 2,
+    "k1": 8,
+    "replicate": 1,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "disjoint_cache"
+  },
+  {
+    "dataset": "citeseer",
+    "batch_kind": "local",
+    "k0": 2,
+    "k1": 8,
+    "replicate": 1,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "count_key"
+  },
+  {
+    "dataset": "enron",
+    "batch_kind": "random",
+    "k0": 2,
+    "k1": 8,
+    "replicate": 0,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "count_key"
+  },
+  {
+    "dataset": "enron",
+    "batch_kind": "random",
+    "k0": 2,
+    "k1": 8,
+    "replicate": 0,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "disjoint_cache"
+  },
+  {
+    "dataset": "enron",
+    "batch_kind": "random",
+    "k0": 2,
+    "k1": 8,
+    "replicate": 0,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "generic_cse"
+  },
+  {
+    "dataset": "cora",
+    "batch_kind": "local",
+    "k0": 8,
+    "k1": 2,
+    "replicate": 2,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "count_key"
+  },
+  {
+    "dataset": "cora",
+    "batch_kind": "local",
+    "k0": 8,
+    "k1": 2,
+    "replicate": 2,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "disjoint_cache"
+  },
+  {
+    "dataset": "cora",
+    "batch_kind": "local",
+    "k0": 8,
+    "k1": 2,
+    "replicate": 2,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "generic_cse"
+  },
+  {
+    "dataset": "citeseer",
+    "batch_kind": "random",
+    "k0": 8,
+    "k1": 2,
+    "replicate": 0,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "count_key"
+  },
+  {
+    "dataset": "citeseer",
+    "batch_kind": "random",
+    "k0": 8,
+    "k1": 2,
+    "replicate": 0,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "generic_cse"
+  },
+  {
+    "dataset": "citeseer",
+    "batch_kind": "random",
+    "k0": 8,
+    "k1": 2,
+    "replicate": 0,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "disjoint_cache"
+  },
+  {
+    "dataset": "enron",
+    "batch_kind": "random",
+    "k0": 8,
+    "k1": 2,
+    "replicate": 2,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "count_key"
+  },
+  {
+    "dataset": "enron",
+    "batch_kind": "random",
+    "k0": 8,
+    "k1": 2,
+    "replicate": 2,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "disjoint_cache"
+  },
+  {
+    "dataset": "enron",
+    "batch_kind": "random",
+    "k0": 8,
+    "k1": 2,
+    "replicate": 2,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "generic_cse"
+  },
+  {
+    "dataset": "citeseer",
+    "batch_kind": "random",
+    "k0": 2,
+    "k1": 8,
+    "replicate": 4,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "disjoint_cache"
+  },
+  {
+    "dataset": "citeseer",
+    "batch_kind": "random",
+    "k0": 2,
+    "k1": 8,
+    "replicate": 4,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "generic_cse"
+  },
+  {
+    "dataset": "citeseer",
+    "batch_kind": "random",
+    "k0": 2,
+    "k1": 8,
+    "replicate": 4,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "count_key"
+  },
+  {
+    "dataset": "cora",
+    "batch_kind": "random",
+    "k0": 2,
+    "k1": 8,
+    "replicate": 4,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "count_key"
+  },
+  {
+    "dataset": "cora",
+    "batch_kind": "random",
+    "k0": 2,
+    "k1": 8,
+    "replicate": 4,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "disjoint_cache"
+  },
+  {
+    "dataset": "cora",
+    "batch_kind": "random",
+    "k0": 2,
+    "k1": 8,
+    "replicate": 4,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "generic_cse"
+  },
+  {
+    "dataset": "citeseer",
+    "batch_kind": "random",
+    "k0": 8,
+    "k1": 2,
+    "replicate": 1,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "disjoint_cache"
+  },
+  {
+    "dataset": "citeseer",
+    "batch_kind": "random",
+    "k0": 8,
+    "k1": 2,
+    "replicate": 1,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "generic_cse"
+  },
+  {
+    "dataset": "citeseer",
+    "batch_kind": "random",
+    "k0": 8,
+    "k1": 2,
+    "replicate": 1,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "count_key"
+  },
+  {
+    "dataset": "citeseer",
+    "batch_kind": "local",
+    "k0": 8,
+    "k1": 2,
+    "replicate": 4,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "generic_cse"
+  },
+  {
+    "dataset": "citeseer",
+    "batch_kind": "local",
+    "k0": 8,
+    "k1": 2,
+    "replicate": 4,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "count_key"
+  },
+  {
+    "dataset": "citeseer",
+    "batch_kind": "local",
+    "k0": 8,
+    "k1": 2,
+    "replicate": 4,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "disjoint_cache"
+  },
+  {
+    "dataset": "cora",
+    "batch_kind": "local",
+    "k0": 8,
+    "k1": 2,
+    "replicate": 3,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "generic_cse"
+  },
+  {
+    "dataset": "cora",
+    "batch_kind": "local",
+    "k0": 8,
+    "k1": 2,
+    "replicate": 3,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "disjoint_cache"
+  },
+  {
+    "dataset": "cora",
+    "batch_kind": "local",
+    "k0": 8,
+    "k1": 2,
+    "replicate": 3,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "count_key"
+  },
+  {
+    "dataset": "cora",
+    "batch_kind": "local",
+    "k0": 2,
+    "k1": 8,
+    "replicate": 1,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "disjoint_cache"
+  },
+  {
+    "dataset": "cora",
+    "batch_kind": "local",
+    "k0": 2,
+    "k1": 8,
+    "replicate": 1,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "count_key"
+  },
+  {
+    "dataset": "cora",
+    "batch_kind": "local",
+    "k0": 2,
+    "k1": 8,
+    "replicate": 1,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "generic_cse"
+  },
+  {
+    "dataset": "enron",
+    "batch_kind": "local",
+    "k0": 2,
+    "k1": 8,
+    "replicate": 1,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "generic_cse"
+  },
+  {
+    "dataset": "enron",
+    "batch_kind": "local",
+    "k0": 2,
+    "k1": 8,
+    "replicate": 1,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "disjoint_cache"
+  },
+  {
+    "dataset": "enron",
+    "batch_kind": "local",
+    "k0": 2,
+    "k1": 8,
+    "replicate": 1,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "count_key"
+  },
+  {
+    "dataset": "citeseer",
+    "batch_kind": "local",
+    "k0": 2,
+    "k1": 8,
+    "replicate": 4,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "count_key"
+  },
+  {
+    "dataset": "citeseer",
+    "batch_kind": "local",
+    "k0": 2,
+    "k1": 8,
+    "replicate": 4,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "generic_cse"
+  },
+  {
+    "dataset": "citeseer",
+    "batch_kind": "local",
+    "k0": 2,
+    "k1": 8,
+    "replicate": 4,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "disjoint_cache"
+  },
+  {
+    "dataset": "cora",
+    "batch_kind": "local",
+    "k0": 8,
+    "k1": 2,
+    "replicate": 4,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "disjoint_cache"
+  },
+  {
+    "dataset": "cora",
+    "batch_kind": "local",
+    "k0": 8,
+    "k1": 2,
+    "replicate": 4,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "count_key"
+  },
+  {
+    "dataset": "cora",
+    "batch_kind": "local",
+    "k0": 8,
+    "k1": 2,
+    "replicate": 4,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "generic_cse"
+  },
+  {
+    "dataset": "enron",
+    "batch_kind": "random",
+    "k0": 8,
+    "k1": 2,
+    "replicate": 4,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "count_key"
+  },
+  {
+    "dataset": "enron",
+    "batch_kind": "random",
+    "k0": 8,
+    "k1": 2,
+    "replicate": 4,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "disjoint_cache"
+  },
+  {
+    "dataset": "enron",
+    "batch_kind": "random",
+    "k0": 8,
+    "k1": 2,
+    "replicate": 4,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "generic_cse"
+  },
+  {
+    "dataset": "cora",
+    "batch_kind": "local",
+    "k0": 8,
+    "k1": 2,
+    "replicate": 1,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "generic_cse"
+  },
+  {
+    "dataset": "cora",
+    "batch_kind": "local",
+    "k0": 8,
+    "k1": 2,
+    "replicate": 1,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "count_key"
+  },
+  {
+    "dataset": "cora",
+    "batch_kind": "local",
+    "k0": 8,
+    "k1": 2,
+    "replicate": 1,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "disjoint_cache"
+  },
+  {
+    "dataset": "citeseer",
+    "batch_kind": "random",
+    "k0": 2,
+    "k1": 8,
+    "replicate": 2,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "generic_cse"
+  },
+  {
+    "dataset": "citeseer",
+    "batch_kind": "random",
+    "k0": 2,
+    "k1": 8,
+    "replicate": 2,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "disjoint_cache"
+  },
+  {
+    "dataset": "citeseer",
+    "batch_kind": "random",
+    "k0": 2,
+    "k1": 8,
+    "replicate": 2,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "count_key"
+  },
+  {
+    "dataset": "enron",
+    "batch_kind": "local",
+    "k0": 2,
+    "k1": 8,
+    "replicate": 3,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "disjoint_cache"
+  },
+  {
+    "dataset": "enron",
+    "batch_kind": "local",
+    "k0": 2,
+    "k1": 8,
+    "replicate": 3,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "count_key"
+  },
+  {
+    "dataset": "enron",
+    "batch_kind": "local",
+    "k0": 2,
+    "k1": 8,
+    "replicate": 3,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "generic_cse"
+  },
+  {
+    "dataset": "citeseer",
+    "batch_kind": "random",
+    "k0": 2,
+    "k1": 8,
+    "replicate": 1,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "generic_cse"
+  },
+  {
+    "dataset": "citeseer",
+    "batch_kind": "random",
+    "k0": 2,
+    "k1": 8,
+    "replicate": 1,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "disjoint_cache"
+  },
+  {
+    "dataset": "citeseer",
+    "batch_kind": "random",
+    "k0": 2,
+    "k1": 8,
+    "replicate": 1,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "count_key"
+  },
+  {
+    "dataset": "cora",
+    "batch_kind": "local",
+    "k0": 8,
+    "k1": 2,
+    "replicate": 0,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "generic_cse"
+  },
+  {
+    "dataset": "cora",
+    "batch_kind": "local",
+    "k0": 8,
+    "k1": 2,
+    "replicate": 0,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "count_key"
+  },
+  {
+    "dataset": "cora",
+    "batch_kind": "local",
+    "k0": 8,
+    "k1": 2,
+    "replicate": 0,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "disjoint_cache"
+  },
+  {
+    "dataset": "enron",
+    "batch_kind": "local",
+    "k0": 8,
+    "k1": 2,
+    "replicate": 0,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "generic_cse"
+  },
+  {
+    "dataset": "enron",
+    "batch_kind": "local",
+    "k0": 8,
+    "k1": 2,
+    "replicate": 0,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "disjoint_cache"
+  },
+  {
+    "dataset": "enron",
+    "batch_kind": "local",
+    "k0": 8,
+    "k1": 2,
+    "replicate": 0,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "count_key"
+  },
+  {
+    "dataset": "enron",
+    "batch_kind": "local",
+    "k0": 8,
+    "k1": 2,
+    "replicate": 4,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "disjoint_cache"
+  },
+  {
+    "dataset": "enron",
+    "batch_kind": "local",
+    "k0": 8,
+    "k1": 2,
+    "replicate": 4,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "count_key"
+  },
+  {
+    "dataset": "enron",
+    "batch_kind": "local",
+    "k0": 8,
+    "k1": 2,
+    "replicate": 4,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "generic_cse"
+  },
+  {
+    "dataset": "citeseer",
+    "batch_kind": "local",
+    "k0": 8,
+    "k1": 2,
+    "replicate": 1,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "count_key"
+  },
+  {
+    "dataset": "citeseer",
+    "batch_kind": "local",
+    "k0": 8,
+    "k1": 2,
+    "replicate": 1,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "disjoint_cache"
+  },
+  {
+    "dataset": "citeseer",
+    "batch_kind": "local",
+    "k0": 8,
+    "k1": 2,
+    "replicate": 1,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "generic_cse"
+  },
+  {
+    "dataset": "enron",
+    "batch_kind": "local",
+    "k0": 8,
+    "k1": 2,
+    "replicate": 1,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "disjoint_cache"
+  },
+  {
+    "dataset": "enron",
+    "batch_kind": "local",
+    "k0": 8,
+    "k1": 2,
+    "replicate": 1,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "count_key"
+  },
+  {
+    "dataset": "enron",
+    "batch_kind": "local",
+    "k0": 8,
+    "k1": 2,
+    "replicate": 1,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "generic_cse"
+  },
+  {
+    "dataset": "cora",
+    "batch_kind": "local",
+    "k0": 2,
+    "k1": 8,
+    "replicate": 2,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "generic_cse"
+  },
+  {
+    "dataset": "cora",
+    "batch_kind": "local",
+    "k0": 2,
+    "k1": 8,
+    "replicate": 2,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "disjoint_cache"
+  },
+  {
+    "dataset": "cora",
+    "batch_kind": "local",
+    "k0": 2,
+    "k1": 8,
+    "replicate": 2,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "count_key"
+  },
+  {
+    "dataset": "enron",
+    "batch_kind": "local",
+    "k0": 8,
+    "k1": 2,
+    "replicate": 3,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "count_key"
+  },
+  {
+    "dataset": "enron",
+    "batch_kind": "local",
+    "k0": 8,
+    "k1": 2,
+    "replicate": 3,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "disjoint_cache"
+  },
+  {
+    "dataset": "enron",
+    "batch_kind": "local",
+    "k0": 8,
+    "k1": 2,
+    "replicate": 3,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "generic_cse"
+  },
+  {
+    "dataset": "enron",
+    "batch_kind": "random",
+    "k0": 2,
+    "k1": 8,
+    "replicate": 1,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "count_key"
+  },
+  {
+    "dataset": "enron",
+    "batch_kind": "random",
+    "k0": 2,
+    "k1": 8,
+    "replicate": 1,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "disjoint_cache"
+  },
+  {
+    "dataset": "enron",
+    "batch_kind": "random",
+    "k0": 2,
+    "k1": 8,
+    "replicate": 1,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "generic_cse"
+  },
+  {
+    "dataset": "citeseer",
+    "batch_kind": "random",
+    "k0": 2,
+    "k1": 8,
+    "replicate": 0,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "disjoint_cache"
+  },
+  {
+    "dataset": "citeseer",
+    "batch_kind": "random",
+    "k0": 2,
+    "k1": 8,
+    "replicate": 0,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "generic_cse"
+  },
+  {
+    "dataset": "citeseer",
+    "batch_kind": "random",
+    "k0": 2,
+    "k1": 8,
+    "replicate": 0,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "count_key"
+  },
+  {
+    "dataset": "citeseer",
+    "batch_kind": "random",
+    "k0": 8,
+    "k1": 2,
+    "replicate": 3,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "disjoint_cache"
+  },
+  {
+    "dataset": "citeseer",
+    "batch_kind": "random",
+    "k0": 8,
+    "k1": 2,
+    "replicate": 3,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "count_key"
+  },
+  {
+    "dataset": "citeseer",
+    "batch_kind": "random",
+    "k0": 8,
+    "k1": 2,
+    "replicate": 3,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "generic_cse"
+  },
+  {
+    "dataset": "cora",
+    "batch_kind": "random",
+    "k0": 8,
+    "k1": 2,
+    "replicate": 4,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "generic_cse"
+  },
+  {
+    "dataset": "cora",
+    "batch_kind": "random",
+    "k0": 8,
+    "k1": 2,
+    "replicate": 4,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "disjoint_cache"
+  },
+  {
+    "dataset": "cora",
+    "batch_kind": "random",
+    "k0": 8,
+    "k1": 2,
+    "replicate": 4,
+    "batch_size": 512,
+    "hidden": 128,
+    "method": "count_key"
+  }
+]

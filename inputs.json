@@ -1,0 +1,47 @@
+[
+  {
+    "filename": "cora.tgz",
+    "url": "https://linqs-data.soe.ucsc.edu/public/lbc/cora.tgz",
+    "sha256": "0d4ed463d1627bb7f3e8420effe8f5545fd492ae8f88dab44ce86cee7b26d7e8",
+    "destinations": [
+      "artifact/batch/inputs/cora.tgz",
+      "artifact/revision/reuse/inputs/cora.tgz",
+      "artifact/prior/round2/inputs/cora.tgz"
+    ]
+  },
+  {
+    "filename": "citeseer.tgz",
+    "url": "https://linqs-data.soe.ucsc.edu/public/lbc/citeseer.tgz",
+    "sha256": "b02ee7b5d83130f8fd45b59017a76fdae3e998629a1904c2c5e07343a9664685",
+    "destinations": [
+      "artifact/batch/inputs/citeseer.tgz",
+      "artifact/revision/reuse/inputs/citeseer.tgz",
+      "artifact/prior/round2/inputs/citeseer.tgz"
+    ]
+  },
+  {
+    "filename": "email-Enron.txt.gz",
+    "url": "https://snap.stanford.edu/data/email-Enron.txt.gz",
+    "sha256": "55cfead79b1f0161786179a48796c2a119bd7026a246238b257b6be9d8b69b68",
+    "destinations": [
+      "artifact/batch/inputs/email-Enron.txt.gz",
+      "artifact/revision/reuse/inputs/email-Enron.txt.gz"
+    ]
+  },
+  {
+    "filename": "email-Eu-core-temporal.txt.gz",
+    "url": "https://snap.stanford.edu/data/email-Eu-core-temporal.txt.gz",
+    "sha256": "f6cc93249978e59d1aba111b55ea10ec553917419a3be1210012b5db3580efa6",
+    "destinations": [
+      "artifact/inputs/email-Eu-core-temporal.txt.gz"
+    ]
+  },
+  {
+    "filename": "amazon_verified.npz",
+    "url": "https://raw.githubusercontent.com/shchur/gnn-benchmark/master/data/npz/amazon_electronics_computers.npz",
+    "sha256": "736ba1d9fd85eac2da83a5ad25c463f04b0031a6ca01563f90a7099d9e8ffb2c",
+    "destinations": [
+      "artifact/audit/amazon_verified.npz"
+    ]
+  }
+]

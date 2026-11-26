@@ -1,0 +1,218 @@
+[
+  {
+    "dataset": "cora",
+    "batch_kind": "random",
+    "method": "disjoint_cache",
+    "batch_size": 512,
+    "fanout": [
+      8,
+      8
+    ],
+    "hidden": 128,
+    "preexisting_tracked_bytes": 2479072,
+    "peak_tracked_bytes": 10407904,
+    "peak_added_tracked_bytes": 7928832,
+    "timeline_points": 34,
+    "plan_array_bytes": 247776,
+    "scope": "forward-only torch CPU tensor allocations; excludes Python/NumPy allocator and caches",
+    "timeline": "memory/cora_random_disjoint_cache.json"
+  },
+  {
+    "dataset": "cora",
+    "batch_kind": "random",
+    "method": "generic_cse",
+    "batch_size": 512,
+    "fanout": [
+      8,
+      8
+    ],
+    "hidden": 128,
+    "preexisting_tracked_bytes": 2382064,
+    "peak_tracked_bytes": 6761200,
+    "peak_added_tracked_bytes": 4379136,
+    "timeline_points": 31,
+    "plan_array_bytes": 150768,
+    "scope": "forward-only torch CPU tensor allocations; excludes Python/NumPy allocator and caches",
+    "timeline": "memory/cora_random_generic_cse.json"
+  },
+  {
+    "dataset": "cora",
+    "batch_kind": "random",
+    "method": "count_key",
+    "batch_size": 512,
+    "fanout": [
+      8,
+      8
+    ],
+    "hidden": 128,
+    "preexisting_tracked_bytes": 2382064,
+    "peak_tracked_bytes": 6761200,
+    "peak_added_tracked_bytes": 4379136,
+    "timeline_points": 32,
+    "plan_array_bytes": 150768,
+    "scope": "forward-only torch CPU tensor allocations; excludes Python/NumPy allocator and caches",
+    "timeline": "memory/cora_random_count_key.json"
+  },
+  {
+    "dataset": "cora",
+    "batch_kind": "local",
+    "method": "disjoint_cache",
+    "batch_size": 512,
+    "fanout": [
+      8,
+      8
+    ],
+    "hidden": 128,
+    "preexisting_tracked_bytes": 1725520,
+    "peak_tracked_bytes": 12213840,
+    "peak_added_tracked_bytes": 10488320,
+    "timeline_points": 32,
+    "plan_array_bytes": 327760,
+    "scope": "forward-only torch CPU tensor allocations; excludes Python/NumPy allocator and caches",
+    "timeline": "memory/cora_local_disjoint_cache.json"
+  },
+  {
+    "dataset": "cora",
+    "batch_kind": "local",
+    "method": "generic_cse",
+    "batch_size": 512,
+    "fanout": [
+      8,
+      8
+    ],
+    "hidden": 128,
+    "preexisting_tracked_bytes": 1520032,
+    "peak_tracked_bytes": 4494240,
+    "peak_added_tracked_bytes": 2974208,
+    "timeline_points": 31,
+    "plan_array_bytes": 122272,
+    "scope": "forward-only torch CPU tensor allocations; excludes Python/NumPy allocator and caches",
+    "timeline": "memory/cora_local_generic_cse.json"
+  },
+  {
+    "dataset": "cora",
+    "batch_kind": "local",
+    "method": "count_key",
+    "batch_size": 512,
+    "fanout": [
+      8,
+      8
+    ],
+    "hidden": 128,
+    "preexisting_tracked_bytes": 1520032,
+    "peak_tracked_bytes": 4494240,
+    "peak_added_tracked_bytes": 2974208,
+    "timeline_points": 31,
+    "plan_array_bytes": 122272,
+    "scope": "forward-only torch CPU tensor allocations; excludes Python/NumPy allocator and caches",
+    "timeline": "memory/cora_local_count_key.json"
+  },
+  {
+    "dataset": "enron",
+    "batch_kind": "random",
+    "method": "disjoint_cache",
+    "batch_size": 512,
+    "fanout": [
+      8,
+      8
+    ],
+    "hidden": 128,
+    "preexisting_tracked_bytes": 6340752,
+    "peak_tracked_bytes": 16994960,
+    "peak_added_tracked_bytes": 10654208,
+    "timeline_points": 32,
+    "plan_array_bytes": 332944,
+    "scope": "forward-only torch CPU tensor allocations; excludes Python/NumPy allocator and caches",
+    "timeline": "memory/enron_random_disjoint_cache.json"
+  },
+  {
+    "dataset": "enron",
+    "batch_kind": "random",
+    "method": "generic_cse",
+    "batch_size": 512,
+    "fanout": [
+      8,
+      8
+    ],
+    "hidden": 128,
+    "preexisting_tracked_bytes": 6276816,
+    "peak_tracked_bytes": 14655696,
+    "peak_added_tracked_bytes": 8378880,
+    "timeline_points": 31,
+    "plan_array_bytes": 269008,
+    "scope": "forward-only torch CPU tensor allocations; excludes Python/NumPy allocator and caches",
+    "timeline": "memory/enron_random_generic_cse.json"
+  },
+  {
+    "dataset": "enron",
+    "batch_kind": "random",
+    "method": "count_key",
+    "batch_size": 512,
+    "fanout": [
+      8,
+      8
+    ],
+    "hidden": 128,
+    "preexisting_tracked_bytes": 6276816,
+    "peak_tracked_bytes": 14655696,
+    "peak_added_tracked_bytes": 8378880,
+    "timeline_points": 32,
+    "plan_array_bytes": 269008,
+    "scope": "forward-only torch CPU tensor allocations; excludes Python/NumPy allocator and caches",
+    "timeline": "memory/enron_random_count_key.json"
+  },
+  {
+    "dataset": "enron",
+    "batch_kind": "local",
+    "method": "disjoint_cache",
+    "batch_size": 512,
+    "fanout": [
+      8,
+      8
+    ],
+    "hidden": 128,
+    "preexisting_tracked_bytes": 5317856,
+    "peak_tracked_bytes": 21545184,
+    "peak_added_tracked_bytes": 16227328,
+    "timeline_points": 32,
+    "plan_array_bytes": 507104,
+    "scope": "forward-only torch CPU tensor allocations; excludes Python/NumPy allocator and caches",
+    "timeline": "memory/enron_local_disjoint_cache.json"
+  },
+  {
+    "dataset": "enron",
+    "batch_kind": "local",
+    "method": "generic_cse",
+    "batch_size": 512,
+    "fanout": [
+      8,
+      8
+    ],
+    "hidden": 128,
+    "preexisting_tracked_bytes": 5080912,
+    "peak_tracked_bytes": 12855632,
+    "peak_added_tracked_bytes": 7774720,
+    "timeline_points": 32,
+    "plan_array_bytes": 270160,
+    "scope": "forward-only torch CPU tensor allocations; excludes Python/NumPy allocator and caches",
+    "timeline": "memory/enron_local_generic_cse.json"
+  },
+  {
+    "dataset": "enron",
+    "batch_kind": "local",
+    "method": "count_key",
+    "batch_size": 512,
+    "fanout": [
+      8,
+      8
+    ],
+    "hidden": 128,
+    "preexisting_tracked_bytes": 5080912,
+    "peak_tracked_bytes": 12855632,
+    "peak_added_tracked_bytes": 7774720,
+    "timeline_points": 31,
+    "plan_array_bytes": 270160,
+    "scope": "forward-only torch CPU tensor allocations; excludes Python/NumPy allocator and caches",
+    "timeline": "memory/enron_local_count_key.json"
+  }
+]

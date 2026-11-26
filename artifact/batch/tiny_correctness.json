@@ -1,0 +1,677 @@
+[
+  {
+    "fanout": [
+      1,
+      2
+    ],
+    "draw": 0,
+    "method": "disjoint_cache",
+    "max_abs_error": 0.0
+  },
+  {
+    "fanout": [
+      1,
+      2
+    ],
+    "draw": 0,
+    "method": "generic_cse",
+    "max_abs_error": 0.0
+  },
+  {
+    "fanout": [
+      1,
+      2
+    ],
+    "draw": 0,
+    "method": "count_key",
+    "max_abs_error": 0.0
+  },
+  {
+    "fanout": [
+      1,
+      2
+    ],
+    "draw": 1,
+    "method": "disjoint_cache",
+    "max_abs_error": 0.0
+  },
+  {
+    "fanout": [
+      1,
+      2
+    ],
+    "draw": 1,
+    "method": "generic_cse",
+    "max_abs_error": 0.0
+  },
+  {
+    "fanout": [
+      1,
+      2
+    ],
+    "draw": 1,
+    "method": "count_key",
+    "max_abs_error": 0.0
+  },
+  {
+    "fanout": [
+      1,
+      2
+    ],
+    "draw": 2,
+    "method": "disjoint_cache",
+    "max_abs_error": 0.0
+  },
+  {
+    "fanout": [
+      1,
+      2
+    ],
+    "draw": 2,
+    "method": "generic_cse",
+    "max_abs_error": 0.0
+  },
+  {
+    "fanout": [
+      1,
+      2
+    ],
+    "draw": 2,
+    "method": "count_key",
+    "max_abs_error": 0.0
+  },
+  {
+    "fanout": [
+      1,
+      2
+    ],
+    "draw": 3,
+    "method": "disjoint_cache",
+    "max_abs_error": 0.0
+  },
+  {
+    "fanout": [
+      1,
+      2
+    ],
+    "draw": 3,
+    "method": "generic_cse",
+    "max_abs_error": 0.0
+  },
+  {
+    "fanout": [
+      1,
+      2
+    ],
+    "draw": 3,
+    "method": "count_key",
+    "max_abs_error": 0.0
+  },
+  {
+    "fanout": [
+      1,
+      2
+    ],
+    "draw": 4,
+    "method": "disjoint_cache",
+    "max_abs_error": 0.0
+  },
+  {
+    "fanout": [
+      1,
+      2
+    ],
+    "draw": 4,
+    "method": "generic_cse",
+    "max_abs_error": 0.0
+  },
+  {
+    "fanout": [
+      1,
+      2
+    ],
+    "draw": 4,
+    "method": "count_key",
+    "max_abs_error": 0.0
+  },
+  {
+    "fanout": [
+      2,
+      1
+    ],
+    "draw": 0,
+    "method": "disjoint_cache",
+    "max_abs_error": 0.0
+  },
+  {
+    "fanout": [
+      2,
+      1
+    ],
+    "draw": 0,
+    "method": "generic_cse",
+    "max_abs_error": 0.0
+  },
+  {
+    "fanout": [
+      2,
+      1
+    ],
+    "draw": 0,
+    "method": "count_key",
+    "max_abs_error": 0.0
+  },
+  {
+    "fanout": [
+      2,
+      1
+    ],
+    "draw": 1,
+    "method": "disjoint_cache",
+    "max_abs_error": 0.0
+  },
+  {
+    "fanout": [
+      2,
+      1
+    ],
+    "draw": 1,
+    "method": "generic_cse",
+    "max_abs_error": 0.0
+  },
+  {
+    "fanout": [
+      2,
+      1
+    ],
+    "draw": 1,
+    "method": "count_key",
+    "max_abs_error": 0.0
+  },
+  {
+    "fanout": [
+      2,
+      1
+    ],
+    "draw": 2,
+    "method": "disjoint_cache",
+    "max_abs_error": 0.0
+  },
+  {
+    "fanout": [
+      2,
+      1
+    ],
+    "draw": 2,
+    "method": "generic_cse",
+    "max_abs_error": 0.0
+  },
+  {
+    "fanout": [
+      2,
+      1
+    ],
+    "draw": 2,
+    "method": "count_key",
+    "max_abs_error": 0.0
+  },
+  {
+    "fanout": [
+      2,
+      1
+    ],
+    "draw": 3,
+    "method": "disjoint_cache",
+    "max_abs_error": 0.0
+  },
+  {
+    "fanout": [
+      2,
+      1
+    ],
+    "draw": 3,
+    "method": "generic_cse",
+    "max_abs_error": 0.0
+  },
+  {
+    "fanout": [
+      2,
+      1
+    ],
+    "draw": 3,
+    "method": "count_key",
+    "max_abs_error": 0.0
+  },
+  {
+    "fanout": [
+      2,
+      1
+    ],
+    "draw": 4,
+    "method": "disjoint_cache",
+    "max_abs_error": 0.0
+  },
+  {
+    "fanout": [
+      2,
+      1
+    ],
+    "draw": 4,
+    "method": "generic_cse",
+    "max_abs_error": 0.0
+  },
+  {
+    "fanout": [
+      2,
+      1
+    ],
+    "draw": 4,
+    "method": "count_key",
+    "max_abs_error": 0.0
+  },
+  {
+    "fanout": [
+      2,
+      2
+    ],
+    "draw": 0,
+    "method": "disjoint_cache",
+    "max_abs_error": 0.0
+  },
+  {
+    "fanout": [
+      2,
+      2
+    ],
+    "draw": 0,
+    "method": "generic_cse",
+    "max_abs_error": 0.0
+  },
+  {
+    "fanout": [
+      2,
+      2
+    ],
+    "draw": 0,
+    "method": "count_key",
+    "max_abs_error": 0.0
+  },
+  {
+    "fanout": [
+      2,
+      2
+    ],
+    "draw": 1,
+    "method": "disjoint_cache",
+    "max_abs_error": 0.0
+  },
+  {
+    "fanout": [
+      2,
+      2
+    ],
+    "draw": 1,
+    "method": "generic_cse",
+    "max_abs_error": 0.0
+  },
+  {
+    "fanout": [
+      2,
+      2
+    ],
+    "draw": 1,
+    "method": "count_key",
+    "max_abs_error": 0.0
+  },
+  {
+    "fanout": [
+      2,
+      2
+    ],
+    "draw": 2,
+    "method": "disjoint_cache",
+    "max_abs_error": 0.0
+  },
+  {
+    "fanout": [
+      2,
+      2
+    ],
+    "draw": 2,
+    "method": "generic_cse",
+    "max_abs_error": 0.0
+  },
+  {
+    "fanout": [
+      2,
+      2
+    ],
+    "draw": 2,
+    "method": "count_key",
+    "max_abs_error": 0.0
+  },
+  {
+    "fanout": [
+      2,
+      2
+    ],
+    "draw": 3,
+    "method": "disjoint_cache",
+    "max_abs_error": 0.0
+  },
+  {
+    "fanout": [
+      2,
+      2
+    ],
+    "draw": 3,
+    "method": "generic_cse",
+    "max_abs_error": 0.0
+  },
+  {
+    "fanout": [
+      2,
+      2
+    ],
+    "draw": 3,
+    "method": "count_key",
+    "max_abs_error": 0.0
+  },
+  {
+    "fanout": [
+      2,
+      2
+    ],
+    "draw": 4,
+    "method": "disjoint_cache",
+    "max_abs_error": 0.0
+  },
+  {
+    "fanout": [
+      2,
+      2
+    ],
+    "draw": 4,
+    "method": "generic_cse",
+    "max_abs_error": 0.0
+  },
+  {
+    "fanout": [
+      2,
+      2
+    ],
+    "draw": 4,
+    "method": "count_key",
+    "max_abs_error": 0.0
+  },
+  {
+    "fanout": [
+      -1,
+      2
+    ],
+    "draw": 0,
+    "method": "disjoint_cache",
+    "max_abs_error": 0.0
+  },
+  {
+    "fanout": [
+      -1,
+      2
+    ],
+    "draw": 0,
+    "method": "generic_cse",
+    "max_abs_error": 0.0
+  },
+  {
+    "fanout": [
+      -1,
+      2
+    ],
+    "draw": 0,
+    "method": "count_key",
+    "max_abs_error": 0.0
+  },
+  {
+    "fanout": [
+      -1,
+      2
+    ],
+    "draw": 1,
+    "method": "disjoint_cache",
+    "max_abs_error": 0.0
+  },
+  {
+    "fanout": [
+      -1,
+      2
+    ],
+    "draw": 1,
+    "method": "generic_cse",
+    "max_abs_error": 0.0
+  },
+  {
+    "fanout": [
+      -1,
+      2
+    ],
+    "draw": 1,
+    "method": "count_key",
+    "max_abs_error": 0.0
+  },
+  {
+    "fanout": [
+      -1,
+      2
+    ],
+    "draw": 2,
+    "method": "disjoint_cache",
+    "max_abs_error": 0.0
+  },
+  {
+    "fanout": [
+      -1,
+      2
+    ],
+    "draw": 2,
+    "method": "generic_cse",
+    "max_abs_error": 0.0
+  },
+  {
+    "fanout": [
+      -1,
+      2
+    ],
+    "draw": 2,
+    "method": "count_key",
+    "max_abs_error": 0.0
+  },
+  {
+    "fanout": [
+      -1,
+      2
+    ],
+    "draw": 3,
+    "method": "disjoint_cache",
+    "max_abs_error": 0.0
+  },
+  {
+    "fanout": [
+      -1,
+      2
+    ],
+    "draw": 3,
+    "method": "generic_cse",
+    "max_abs_error": 0.0
+  },
+  {
+    "fanout": [
+      -1,
+      2
+    ],
+    "draw": 3,
+    "method": "count_key",
+    "max_abs_error": 0.0
+  },
+  {
+    "fanout": [
+      -1,
+      2
+    ],
+    "draw": 4,
+    "method": "disjoint_cache",
+    "max_abs_error": 0.0
+  },
+  {
+    "fanout": [
+      -1,
+      2
+    ],
+    "draw": 4,
+    "method": "generic_cse",
+    "max_abs_error": 0.0
+  },
+  {
+    "fanout": [
+      -1,
+      2
+    ],
+    "draw": 4,
+    "method": "count_key",
+    "max_abs_error": 0.0
+  },
+  {
+    "fanout": [
+      2,
+      -1
+    ],
+    "draw": 0,
+    "method": "disjoint_cache",
+    "max_abs_error": 0.0
+  },
+  {
+    "fanout": [
+      2,
+      -1
+    ],
+    "draw": 0,
+    "method": "generic_cse",
+    "max_abs_error": 0.0
+  },
+  {
+    "fanout": [
+      2,
+      -1
+    ],
+    "draw": 0,
+    "method": "count_key",
+    "max_abs_error": 0.0
+  },
+  {
+    "fanout": [
+      2,
+      -1
+    ],
+    "draw": 1,
+    "method": "disjoint_cache",
+    "max_abs_error": 0.0
+  },
+  {
+    "fanout": [
+      2,
+      -1
+    ],
+    "draw": 1,
+    "method": "generic_cse",
+    "max_abs_error": 0.0
+  },
+  {
+    "fanout": [
+      2,
+      -1
+    ],
+    "draw": 1,
+    "method": "count_key",
+    "max_abs_error": 0.0
+  },
+  {
+    "fanout": [
+      2,
+      -1
+    ],
+    "draw": 2,
+    "method": "disjoint_cache",
+    "max_abs_error": 0.0
+  },
+  {
+    "fanout": [
+      2,
+      -1
+    ],
+    "draw": 2,
+    "method": "generic_cse",
+    "max_abs_error": 0.0
+  },
+  {
+    "fanout": [
+      2,
+      -1
+    ],
+    "draw": 2,
+    "method": "count_key",
+    "max_abs_error": 0.0
+  },
+  {
+    "fanout": [
+      2,
+      -1
+    ],
+    "draw": 3,
+    "method": "disjoint_cache",
+    "max_abs_error": 0.0
+  },
+  {
+    "fanout": [
+      2,
+      -1
+    ],
+    "draw": 3,
+    "method": "generic_cse",
+    "max_abs_error": 0.0
+  },
+  {
+    "fanout": [
+      2,
+      -1
+    ],
+    "draw": 3,
+    "method": "count_key",
+    "max_abs_error": 0.0
+  },
+  {
+    "fanout": [
+      2,
+      -1
+    ],
+    "draw": 4,
+    "method": "disjoint_cache",
+    "max_abs_error": 0.0
+  },
+  {
+    "fanout": [
+      2,
+      -1
+    ],
+    "draw": 4,
+    "method": "generic_cse",
+    "max_abs_error": 0.0
+  },
+  {
+    "fanout": [
+      2,
+      -1
+    ],
+    "draw": 4,
+    "method": "count_key",
+    "max_abs_error": 0.0
+  }
+]

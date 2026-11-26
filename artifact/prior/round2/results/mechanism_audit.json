@@ -1,0 +1,146 @@
+[
+  {
+    "graph": "cora",
+    "root": 1287,
+    "fanout": [
+      2,
+      8
+    ],
+    "context": "single",
+    "draws": 128,
+    "intermediate_fanout_checks": 256,
+    "maximum_projection_logit_error": 4.76837158203125e-07
+  },
+  {
+    "graph": "cora",
+    "root": 1287,
+    "fanout": [
+      2,
+      8
+    ],
+    "context": "near",
+    "draws": 128,
+    "intermediate_fanout_checks": 256,
+    "maximum_projection_logit_error": 0.0
+  },
+  {
+    "graph": "cora",
+    "root": 1287,
+    "fanout": [
+      8,
+      2
+    ],
+    "context": "single",
+    "draws": 128,
+    "intermediate_fanout_checks": 1024,
+    "maximum_projection_logit_error": 9.5367431640625e-07
+  },
+  {
+    "graph": "cora",
+    "root": 1287,
+    "fanout": [
+      8,
+      2
+    ],
+    "context": "near",
+    "draws": 128,
+    "intermediate_fanout_checks": 1024,
+    "maximum_projection_logit_error": 0.0
+  },
+  {
+    "graph": "cora",
+    "root": 1287,
+    "fanout": [
+      4,
+      4
+    ],
+    "context": "single",
+    "draws": 128,
+    "intermediate_fanout_checks": 512,
+    "maximum_projection_logit_error": 7.152557373046875e-07
+  },
+  {
+    "graph": "cora",
+    "root": 1287,
+    "fanout": [
+      4,
+      4
+    ],
+    "context": "near",
+    "draws": 128,
+    "intermediate_fanout_checks": 512,
+    "maximum_projection_logit_error": 0.0
+  },
+  {
+    "graph": "citeseer",
+    "root": 668,
+    "fanout": [
+      2,
+      8
+    ],
+    "context": "single",
+    "draws": 128,
+    "intermediate_fanout_checks": 256,
+    "maximum_projection_logit_error": 5.960464477539062e-07
+  },
+  {
+    "graph": "citeseer",
+    "root": 668,
+    "fanout": [
+      2,
+      8
+    ],
+    "context": "near",
+    "draws": 128,
+    "intermediate_fanout_checks": 256,
+    "maximum_projection_logit_error": 0.0
+  },
+  {
+    "graph": "citeseer",
+    "root": 668,
+    "fanout": [
+      8,
+      2
+    ],
+    "context": "single",
+    "draws": 128,
+    "intermediate_fanout_checks": 1024,
+    "maximum_projection_logit_error": 0.0
+  },
+  {
+    "graph": "citeseer",
+    "root": 668,
+    "fanout": [
+      8,
+      2
+    ],
+    "context": "near",
+    "draws": 128,
+    "intermediate_fanout_checks": 1024,
+    "maximum_projection_logit_error": 0.0
+  },
+  {
+    "graph": "citeseer",
+    "root": 668,
+    "fanout": [
+      4,
+      4
+    ],
+    "context": "single",
+    "draws": 128,
+    "intermediate_fanout_checks": 512,
+    "maximum_projection_logit_error": 4.76837158203125e-07
+  },
+  {
+    "graph": "citeseer",
+    "root": 668,
+    "fanout": [
+      4,
+      4
+    ],
+    "context": "near",
+    "draws": 128,
+    "intermediate_fanout_checks": 512,
+    "maximum_projection_logit_error": 0.0
+  }
+]
