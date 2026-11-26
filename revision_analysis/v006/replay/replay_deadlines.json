@@ -1,0 +1,92 @@
+{
+  "input_sha256": "f6cc93249978e59d1aba111b55ea10ec553917419a3be1210012b5db3580efa6",
+  "time_unit": "seconds",
+  "cutoff_timestamp": 34729628,
+  "active_heldout_days": 129,
+  "historical_nonself_edges": 20397,
+  "maximum_historical_in_degree": 180,
+  "batch_cap_events": 32,
+  "tie_and_day_rule": "Stable chronological order. Days are half-open 86400-second bins from the first timestamp. Arrivals exactly at a timeout join the open batch up to the cap.",
+  "modeled_dispatch": "At the 32nd event for a full batch, otherwise at the earlier of first-event time plus timeout and elapsed-day end. Without a timeout, partial batches dispatch at day end, including the final day.",
+  "last_arrival_minus_arrival": "Earliest feasible wait for the realized membership if dispatched at the last constituent event, not a measured service wait.",
+  "schedules": [
+    {
+      "timeout_seconds": null,
+      "batches": 2845,
+      "events": 89111,
+      "events_per_batch_mean": 31.3219683655536,
+      "distinct_sender_batch_pairs": 44062,
+      "distinct_senders_per_batch_mean": 15.487521968365554,
+      "certified_at_zero": 22994,
+      "certified_at_one_percentage_point": {
+        "[8,2]": 22994,
+        "[2,8]": 22994
+      },
+      "certified_event_percent": 25.80377282265938,
+      "first_to_last_span_seconds_per_batch": {
+        "p50": 1092.0,
+        "p95": 17923.199999999997
+      },
+      "last_arrival_minus_arrival_seconds_per_event": {
+        "p50": 489.0,
+        "p95": 6557.5
+      },
+      "modeled_dispatch_minus_arrival_seconds_per_event": {
+        "p50": 492.0,
+        "p95": 7126.5
+      }
+    },
+    {
+      "timeout_seconds": 300,
+      "batches": 12460,
+      "events": 89111,
+      "events_per_batch_mean": 7.151765650080256,
+      "distinct_sender_batch_pairs": 49763,
+      "distinct_senders_per_batch_mean": 3.993820224719101,
+      "certified_at_zero": 49054,
+      "certified_at_one_percentage_point": {
+        "[8,2]": 49054,
+        "[2,8]": 49054
+      },
+      "certified_event_percent": 55.048198314461736,
+      "first_to_last_span_seconds_per_batch": {
+        "p50": 213.0,
+        "p95": 296.0
+      },
+      "last_arrival_minus_arrival_seconds_per_event": {
+        "p50": 97.0,
+        "p95": 279.0
+      },
+      "modeled_dispatch_minus_arrival_seconds_per_event": {
+        "p50": 180.0,
+        "p95": 300.0
+      }
+    },
+    {
+      "timeout_seconds": 60,
+      "batches": 29250,
+      "events": 89111,
+      "events_per_batch_mean": 3.0465299145299145,
+      "distinct_sender_batch_pairs": 53675,
+      "distinct_senders_per_batch_mean": 1.835042735042735,
+      "certified_at_zero": 72946,
+      "certified_at_one_percentage_point": {
+        "[8,2]": 72946,
+        "[2,8]": 72946
+      },
+      "certified_event_percent": 81.85970306696143,
+      "first_to_last_span_seconds_per_batch": {
+        "p50": 6.0,
+        "p95": 57.0
+      },
+      "last_arrival_minus_arrival_seconds_per_event": {
+        "p50": 0.0,
+        "p95": 54.0
+      },
+      "modeled_dispatch_minus_arrival_seconds_per_event": {
+        "p50": 60.0,
+        "p95": 60.0
+      }
+    }
+  ]
+}
