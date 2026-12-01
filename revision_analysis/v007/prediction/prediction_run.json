@@ -1,0 +1,55 @@
+{
+  "roots": [
+    477,
+    560,
+    1123,
+    289,
+    2658,
+    173,
+    102,
+    1498,
+    71,
+    41,
+    492,
+    1259
+  ],
+  "fanouts": [
+    [
+      8,
+      2
+    ],
+    [
+      2,
+      8
+    ]
+  ],
+  "policies": [
+    "uniform",
+    "neighbor_enriched"
+  ],
+  "cutoff": 0.05,
+  "native_replicates_per_mode_cell": 4096,
+  "native_calls": 393216,
+  "followup_q1_draws_per_estimator_root": 65536,
+  "followup_q1_roots": 12,
+  "data_sha256": "0d4ed463d1627bb7f3e8420effe8f5545fd492ae8f88dab44ce86cee7b26d7e8",
+  "checkpoint_sha256": "80f1b33ac6805ea9c83dd0cf28fe047beabe30ba9cd3a296596d0f6ccfcbeff2",
+  "draw_sha256": "7541a8453f8f582b30a047a1c7a03f2d43cc16ba7133c77f3789c6f263a644c7",
+  "source_sha256": "8592e4e4bd111b8e351a9d50e43eba361374de4987b1e98bca8d35acf6cb6b7f",
+  "cpu_affinity": [
+    4
+  ],
+  "torch_threads": 1,
+  "platform": "Linux x86_64",
+  "python": "3.12.3",
+  "numpy": "2.5.4",
+  "torch": "2.7.1+cpu",
+  "pyg_lib": "0.5.0+pt27cpu",
+  "elapsed_seconds": 90.28245383900139,
+  "source_hashes": {
+    "revision/sampling_audit/study.py": "7a678b102c12373cc30b188b4f19fbc3af5db9cc574bf3f4abbc1866d64dc411",
+    "revision/sampling_audit/manifest.json": "482c94620e82dc5844d86651ef2978cebc5a743f02941be89acf818c4a35ac47",
+    "audit/random_requests.py": "127039d130ee2cf73439bf1cf85862357d43716b5d8774c26064eaa662fb1356",
+    "prior/round2/native_study.py": "e4332262339bc408e2fdb6a1ede282fe07ba8e8d5e5bf0a2d911c03d0144eba1"
+  }
+}

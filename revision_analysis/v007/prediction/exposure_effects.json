@@ -1,0 +1,133 @@
+{
+  "panels": [
+    {
+      "graph": "cora",
+      "fanout": [
+        8,
+        2
+      ],
+      "exposure": 0.07171366324297301,
+      "delta": -4.736726588330145e-06,
+      "singleton_mse": 0.0026534052230400115,
+      "covered_effect": -6.60505456579682e-05,
+      "relative_change_percent": -0.17851500958844377,
+      "observed_panel_variance_ratio": 14.883051685803848,
+      "reciprocal_mean_exposure": 13.944344142787696,
+      "estimated_variance_weighted_floor": 15.898173464114736,
+      "unconditional_valid_panel_floor": 11.346269160085331,
+      "informative_ratio_cells": 32,
+      "cells_total": 32,
+      "zero_q_cells": 0,
+      "empirical_cell_ratios_below_cell_floor": 16
+    },
+    {
+      "graph": "cora",
+      "fanout": [
+        2,
+        8
+      ],
+      "exposure": 0.01841900919226775,
+      "delta": 2.2892036454139112e-05,
+      "singleton_mse": 0.035105860465410796,
+      "covered_effect": 0.0012428484189990591,
+      "relative_change_percent": 0.06520858953647994,
+      "observed_panel_variance_ratio": 39.047784879576255,
+      "reciprocal_mean_exposure": 54.291736844335645,
+      "estimated_variance_weighted_floor": 51.584027191620386,
+      "unconditional_valid_panel_floor": 43.90466429316359,
+      "informative_ratio_cells": 32,
+      "cells_total": 32,
+      "zero_q_cells": 0,
+      "empirical_cell_ratios_below_cell_floor": 17
+    },
+    {
+      "graph": "citeseer",
+      "fanout": [
+        8,
+        2
+      ],
+      "exposure": 0.06336888462166759,
+      "delta": -2.267530265482134e-06,
+      "singleton_mse": 0.0017692910058539086,
+      "covered_effect": -3.5783023151188655e-05,
+      "relative_change_percent": -0.1281603906864242,
+      "observed_panel_variance_ratio": 15.066524287252916,
+      "reciprocal_mean_exposure": 15.780615454577088,
+      "estimated_variance_weighted_floor": 15.636630466072571,
+      "unconditional_valid_panel_floor": 13.7803663267137,
+      "informative_ratio_cells": 32,
+      "cells_total": 32,
+      "zero_q_cells": 0,
+      "empirical_cell_ratios_below_cell_floor": 22
+    },
+    {
+      "graph": "citeseer",
+      "fanout": [
+        2,
+        8
+      ],
+      "exposure": 0.016225273913010978,
+      "delta": 9.356684638621354e-06,
+      "singleton_mse": 0.0222083529857533,
+      "covered_effect": 0.0005766734471655525,
+      "relative_change_percent": 0.042131375724366794,
+      "observed_panel_variance_ratio": 61.91914088126117,
+      "reciprocal_mean_exposure": 61.63224148703612,
+      "estimated_variance_weighted_floor": 61.212695429962366,
+      "unconditional_valid_panel_floor": 53.64633609085124,
+      "informative_ratio_cells": 32,
+      "cells_total": 32,
+      "zero_q_cells": 0,
+      "empirical_cell_ratios_below_cell_floor": 15
+    },
+    {
+      "graph": "amazon",
+      "fanout": [
+        8,
+        2
+      ],
+      "exposure": 0.015440248874635585,
+      "delta": -2.3823056134814632e-07,
+      "singleton_mse": 0.0009319234494983232,
+      "covered_effect": -1.542919180140281e-05,
+      "relative_change_percent": -0.025563318690649064
+    },
+    {
+      "graph": "amazon",
+      "fanout": [
+        2,
+        8
+      ],
+      "exposure": 0.004235249601485098,
+      "delta": 7.59477899940616e-07,
+      "singleton_mse": 0.003969941062390474,
+      "covered_effect": 0.00017932305564099545,
+      "relative_change_percent": 0.01913070970084632
+    }
+  ],
+  "ratios": [
+    {
+      "graph": "cora",
+      "exposure_ratio": 3.893459332930797,
+      "raw_abs_effect_ratio": 4.832881110456773,
+      "per_exposure_abs_effect_ratio": 18.816626064452876
+    },
+    {
+      "graph": "citeseer",
+      "exposure_ratio": 3.9055663997667462,
+      "raw_abs_effect_ratio": 4.126376957809596,
+      "per_exposure_abs_effect_ratio": 16.11583919919288
+    },
+    {
+      "graph": "amazon",
+      "exposure_ratio": 3.6456526362038812,
+      "raw_abs_effect_ratio": 3.187995258218475,
+      "per_exposure_abs_effect_ratio": 11.622323317329656
+    }
+  ],
+  "trace_ratio": {
+    "mean_q": 3.3535304585431547,
+    "median_q": 3.7845047092347177,
+    "p95_q": 3.1724137931034475
+  }
+}

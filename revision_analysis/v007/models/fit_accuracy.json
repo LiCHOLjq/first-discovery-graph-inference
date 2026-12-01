@@ -1,0 +1,62 @@
+{
+  "pytorch": "2.7.1+cpu",
+  "numpy": "2.5.4",
+  "threads": 1,
+  "split_seed": 17019,
+  "fits": [
+    {
+      "graph": "cora",
+      "seed": 107,
+      "held_out": 1355,
+      "correct": 1187,
+      "accuracy": 0.8760147601476015,
+      "sha256": "80f1b33ac6805ea9c83dd0cf28fe047beabe30ba9cd3a296596d0f6ccfcbeff2",
+      "arcs": 10556
+    },
+    {
+      "graph": "cora",
+      "seed": 211,
+      "held_out": 1355,
+      "correct": 1182,
+      "accuracy": 0.8723247232472324,
+      "sha256": "e08a2f748e9f616d87015fa58f678637c6b494b520ba4d2a4c27e2adbc493260",
+      "arcs": 10556
+    },
+    {
+      "graph": "citeseer",
+      "seed": 107,
+      "held_out": 1657,
+      "correct": 1271,
+      "accuracy": 0.7670488835244418,
+      "sha256": "868967e779569a5e7a45e337cd46a94838437537dc6b18745900f94b2f44bfb9",
+      "arcs": 9072
+    },
+    {
+      "graph": "citeseer",
+      "seed": 211,
+      "held_out": 1657,
+      "correct": 1272,
+      "accuracy": 0.7676523838261919,
+      "sha256": "fabaf8f3ee0d74a46083053a5972379ef0758c08758fecce6a52ed13c5d42975",
+      "arcs": 9072
+    },
+    {
+      "graph": "amazon",
+      "seed": 107,
+      "held_out": 6877,
+      "correct": 4117,
+      "accuracy": 0.5986622073578596,
+      "sha256": "2f85a507820350850106a1b2be1bb59d73050cb43f7170b94c8333605e257c83",
+      "arcs": 491722
+    },
+    {
+      "graph": "amazon",
+      "seed": 211,
+      "held_out": 6877,
+      "correct": 3749,
+      "accuracy": 0.5451505016722408,
+      "sha256": "f57af9f3b559d6d6c716b61b6733bd3fe7f1f8fd37dfa7c797b9f5c712ed9e02",
+      "arcs": 491722
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "run": "Authorized remote Linux experiment",
+  "isolated_work_directory": true,
+  "command": "OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 OMP_NUM_THREADS=1 python -B replay_certificate_audit.py email-Eu-core-temporal.txt.gz replay_certificate_audit.json --cpu 8 --passes 11",
+  "exit_code": 0,
+  "started_utc": "2026-12-01T13:46:45+00:00",
+  "finished_utc": "2026-12-01T13:46:52+00:00",
+  "environment": {
+    "os": "Linux",
+    "architecture": "x86_64",
+    "cpu_model": "Intel(R) Xeon(R) w9-3475X",
+    "affinity": [
+      8
+    ],
+    "python": "3.12.3",
+    "numpy": "2.5.4"
+  },
+  "script_sha256": "5c61648ff8f20df60e20a8113c77a22b7e12b46ee7eea20b2324018257a2a125",
+  "input_sha256": "f6cc93249978e59d1aba111b55ea10ec553917419a3be1210012b5db3580efa6",
+  "output_sha256": "90aca5ccf5fb9a27196104e30e87cb9f15b0450d2dc564f1e33b5c8f528c452d",
+  "validation": [
+    "All 20 shuffled-order counts match the earlier archived replay.",
+    "Historical graph has 20,397 non-self edges and maximum in-degree 180.",
+    "All three timeout policies match the archived batch counts, distinct sender counts, zero-certificate counts and modeled waiting P95.",
+    "At the one-percent tolerance, exact integer comparisons verify the six constructed degree-boundary cases.",
+    "Two warmups and eleven full measured passes give 484,682 root calls and 31,295 batch calls per fanout.",
+    "Original server and local script SHA-256 agree."
+  ]
+}

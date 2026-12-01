@@ -1,0 +1,350 @@
+{
+  "input_sha256": {
+    "raw_results.json": "acfa9c0ceab8eb1e75e5fc61b28f870d65d72f95791f923ba4e40ec9593de267",
+    "worker_measurements.json": "8f9b580cbd43a3bf0eb1696a35bd1dc9cd186bec3242389640400a58207e6cb8"
+  },
+  "latency": {
+    "schedules": {
+      "[2, 8]": {
+        "configurations": 36,
+        "pairs": 180,
+        "geometric_mean_of_36_config_medians": 1.0012923818534891,
+        "geometric_mean_of_180_paired_speedups": 1.000986386346639,
+        "median_of_36_config_median_state_differences": 50.0,
+        "median_of_36_config_median_state_fractions": 0.18450157474547718,
+        "summed_disjoint_state_occurrences": 112216.0,
+        "summed_count_key_state_occurrences": 87182.0,
+        "summed_removed_state_occurrences": 25034.0,
+        "summed_removed_fraction": 0.2230876167391459
+      },
+      "[8, 2]": {
+        "configurations": 36,
+        "pairs": 180,
+        "geometric_mean_of_36_config_medians": 1.0002468927329367,
+        "geometric_mean_of_180_paired_speedups": 0.9983964864641411,
+        "median_of_36_config_median_state_differences": 160.0,
+        "median_of_36_config_median_state_fractions": 0.2822743279876365,
+        "summed_disjoint_state_occurrences": 200878.0,
+        "summed_count_key_state_occurrences": 130900.0,
+        "summed_removed_state_occurrences": 69978.0,
+        "summed_removed_fraction": 0.3483606965421798
+      },
+      "[8, 8]": {
+        "configurations": 36,
+        "pairs": 180,
+        "geometric_mean_of_36_config_medians": 1.019354884220171,
+        "geometric_mean_of_180_paired_speedups": 1.019401631225508,
+        "median_of_36_config_median_state_differences": 192.0,
+        "median_of_36_config_median_state_fractions": 0.35343497789759215,
+        "summed_disjoint_state_occurrences": 200878.0,
+        "summed_count_key_state_occurrences": 115270.0,
+        "summed_removed_state_occurrences": 85608.0,
+        "summed_removed_fraction": 0.4261691175738508
+      }
+    },
+    "fixed_citeseer_stage_bounds": {
+      "local": {
+        "disjoint_cache": {
+          "marginal_medians_ms": {
+            "sampling_s": 7.908902000053786,
+            "input_cache_s": 7.27656399976695,
+            "plan_s": 0.4990620000171475,
+            "forward_s": 1.5414969966514036,
+            "total_s": 17.321881001407746
+          },
+          "forward_fraction_ratio_of_medians": 0.0889913166200672,
+          "forward_only_ceiling_ratio_of_medians": 1.0976843780345766,
+          "forward_fraction_median_of_draw_ratios": 0.08975849668546204,
+          "paired_forward_difference_ms": 0.7019379991106689,
+          "paired_total_difference_ms": 0.6855970023025293
+        },
+        "count_key": {
+          "marginal_medians_ms": {
+            "sampling_s": 7.954832002724288,
+            "input_cache_s": 7.280239999090554,
+            "plan_s": 0.537931002327241,
+            "forward_s": 0.8181029988918453,
+            "total_s": 16.636283999105217
+          },
+          "forward_fraction_ratio_of_medians": 0.049175825499002485,
+          "forward_only_ceiling_ratio_of_medians": 1.0517191577767893,
+          "forward_fraction_median_of_draw_ratios": 0.049879395231130615,
+          "paired_forward_difference_ms": 0.0,
+          "paired_total_difference_ms": 0.0
+        },
+        "generic_cse": {
+          "marginal_medians_ms": {
+            "sampling_s": 7.979392001288943,
+            "input_cache_s": 7.257907000166597,
+            "plan_s": 1.7552610006532632,
+            "forward_s": 0.8117690013023093,
+            "total_s": 17.871658001240576
+          },
+          "forward_fraction_ratio_of_medians": 0.04542214277186592,
+          "forward_only_ceiling_ratio_of_medians": 1.0475834866982574,
+          "forward_fraction_median_of_draw_ratios": 0.046777962747410445,
+          "paired_forward_difference_ms": 0.007940001523820683,
+          "paired_total_difference_ms": 1.2353740021353588
+        },
+        "paired_disjoint_minus_count_ms": {
+          "sampling_s": -0.020432999008335173,
+          "input_cache_s": 0.03468899740255438,
+          "plan_s": -0.04622100095730275,
+          "forward_s": 0.7019379991106689,
+          "total_s": 0.6855970023025293
+        },
+        "paired_total_savings_fraction_of_baseline_median_forward": 0.4447605177252066
+      },
+      "random": {
+        "disjoint_cache": {
+          "marginal_medians_ms": {
+            "sampling_s": 11.993675998382969,
+            "input_cache_s": 15.162843999860343,
+            "plan_s": 0.3608920014812611,
+            "forward_s": 1.0596039974188898,
+            "total_s": 28.865328997198958
+          },
+          "forward_fraction_ratio_of_medians": 0.03670853699681413,
+          "forward_only_ceiling_ratio_of_medians": 1.0381074040481688,
+          "forward_fraction_median_of_draw_ratios": 0.03670853699681413,
+          "paired_forward_difference_ms": 0.20420299915713258,
+          "paired_total_difference_ms": -0.06326099901343696
+        },
+        "count_key": {
+          "marginal_medians_ms": {
+            "sampling_s": 12.263280001207022,
+            "input_cache_s": 15.343438000854803,
+            "plan_s": 0.5268849999993108,
+            "forward_s": 0.8723690007172991,
+            "total_s": 28.87118400030886
+          },
+          "forward_fraction_ratio_of_medians": 0.030215906653082415,
+          "forward_only_ceiling_ratio_of_medians": 1.0311573543641053,
+          "forward_fraction_median_of_draw_ratios": 0.030215906653082415,
+          "paired_forward_difference_ms": 0.0,
+          "paired_total_difference_ms": 0.0
+        },
+        "generic_cse": {
+          "marginal_medians_ms": {
+            "sampling_s": 11.945958001888357,
+            "input_cache_s": 15.332331000536215,
+            "plan_s": 1.9187839970982168,
+            "forward_s": 0.8651159987493884,
+            "total_s": 30.128352998872288
+          },
+          "forward_fraction_ratio_of_medians": 0.02871434753774194,
+          "forward_only_ceiling_ratio_of_medians": 1.0295632365874545,
+          "forward_fraction_median_of_draw_ratios": 0.0287891940175233,
+          "paired_forward_difference_ms": -0.004998000804334879,
+          "paired_total_difference_ms": 1.310338997427607
+        },
+        "paired_disjoint_minus_count_ms": {
+          "sampling_s": 0.08935699952417053,
+          "input_cache_s": 0.003488996298983693,
+          "plan_s": -0.18165199799113907,
+          "forward_s": 0.20420299915713258,
+          "total_s": -0.06326099901343696
+        },
+        "paired_total_savings_fraction_of_baseline_median_forward": -0.05970249184368469
+      }
+    },
+    "geometric_mean_540_paired_totals": 1.0062182263131831,
+    "same_seed_block_geomeans": [
+      1.0047563870582032,
+      1.0098479600475776,
+      1.0088426829194215,
+      1.0020589965701254,
+      1.0056049225104073
+    ],
+    "approximate_95pct_t_interval_across_five_seed_blocks": [
+      1.0023050237010835,
+      1.0101467068639551
+    ],
+    "favorable_configs": 62,
+    "unfavorable_configs": 46,
+    "ties": 0,
+    "reference_two_sided_sign_p_if_independent": 0.14857634761056204
+  },
+  "memory": [
+    {
+      "graph": "citeseer",
+      "policy": "local",
+      "k0": 2,
+      "k1": 8,
+      "disjoint_cache_rss_MiB": 272.546875,
+      "count_key_rss_MiB": 272.61328125,
+      "rss_paired_saving_percent": -0.017232713434345293,
+      "rss_saving_from_separate_medians_percent": -0.02436507481511363,
+      "disjoint_cache_forward_MiB": 4.650390625,
+      "count_key_forward_MiB": 2.28369140625,
+      "forward_paired_saving_percent": 50.68802408084283,
+      "forward_saving_from_separate_medians_percent": 50.892482150357,
+      "disjoint_forward_share_ratio_of_medians_percent": 1.7062718569053488
+    },
+    {
+      "graph": "citeseer",
+      "policy": "local",
+      "k0": 8,
+      "k1": 2,
+      "disjoint_cache_rss_MiB": 273.39453125,
+      "count_key_rss_MiB": 273.40625,
+      "rss_paired_saving_percent": -0.03287170032442166,
+      "rss_saving_from_separate_medians_percent": -0.004286387860941154,
+      "disjoint_cache_forward_MiB": 5.92431640625,
+      "count_key_forward_MiB": 2.67431640625,
+      "forward_paired_saving_percent": 54.85864996291107,
+      "forward_saving_from_separate_medians_percent": 54.85864996291107,
+      "disjoint_forward_share_ratio_of_medians_percent": 2.1669476632042177
+    },
+    {
+      "graph": "citeseer",
+      "policy": "random",
+      "k0": 2,
+      "k1": 8,
+      "disjoint_cache_rss_MiB": 289.02734375,
+      "count_key_rss_MiB": 288.98046875,
+      "rss_paired_saving_percent": 0.01621818869862457,
+      "rss_saving_from_separate_medians_percent": 0.01621818869862457,
+      "disjoint_cache_forward_MiB": 3.27392578125,
+      "count_key_forward_MiB": 2.7138671875,
+      "forward_paired_saving_percent": 15.921072450670282,
+      "forward_saving_from_separate_medians_percent": 17.106636838180467,
+      "disjoint_forward_share_ratio_of_medians_percent": 1.1327391169196253
+    },
+    {
+      "graph": "citeseer",
+      "policy": "random",
+      "k0": 8,
+      "k1": 2,
+      "disjoint_cache_rss_MiB": 287.3046875,
+      "count_key_rss_MiB": 287.30078125,
+      "rss_paired_saving_percent": 0.0013596193065956719,
+      "rss_saving_from_separate_medians_percent": 0.0013596193065956719,
+      "disjoint_cache_forward_MiB": 3.55419921875,
+      "count_key_forward_MiB": 2.85107421875,
+      "forward_paired_saving_percent": 19.78293721665064,
+      "forward_saving_from_separate_medians_percent": 19.78293721665064,
+      "disjoint_forward_share_ratio_of_medians_percent": 1.2370836165873556
+    },
+    {
+      "graph": "cora",
+      "policy": "local",
+      "k0": 2,
+      "k1": 8,
+      "disjoint_cache_rss_MiB": 234.6484375,
+      "count_key_rss_MiB": 233.95703125,
+      "rss_paired_saving_percent": 0.34940019632963004,
+      "rss_saving_from_separate_medians_percent": 0.2946562343932091,
+      "disjoint_cache_forward_MiB": 4.70166015625,
+      "count_key_forward_MiB": 2.50048828125,
+      "forward_paired_saving_percent": 47.611253196930946,
+      "forward_saving_from_separate_medians_percent": 46.81690725932081,
+      "disjoint_forward_share_ratio_of_medians_percent": 2.003704011986016
+    },
+    {
+      "graph": "cora",
+      "policy": "local",
+      "k0": 8,
+      "k1": 2,
+      "disjoint_cache_rss_MiB": 237.49609375,
+      "count_key_rss_MiB": 234.23046875,
+      "rss_paired_saving_percent": 1.212190989983386,
+      "rss_saving_from_separate_medians_percent": 1.3750226155035405,
+      "disjoint_cache_forward_MiB": 5.64892578125,
+      "count_key_forward_MiB": 3.1171875,
+      "forward_paired_saving_percent": 47.430830039525695,
+      "forward_saving_from_separate_medians_percent": 44.81804823234506,
+      "disjoint_forward_share_ratio_of_medians_percent": 2.3785341864175398
+    },
+    {
+      "graph": "cora",
+      "policy": "random",
+      "k0": 2,
+      "k1": 8,
+      "disjoint_cache_rss_MiB": 239.00390625,
+      "count_key_rss_MiB": 239.0234375,
+      "rss_paired_saving_percent": 0.022881799163176897,
+      "rss_saving_from_separate_medians_percent": -0.008171937566392451,
+      "disjoint_cache_forward_MiB": 4.17724609375,
+      "count_key_forward_MiB": 3.16650390625,
+      "forward_paired_saving_percent": 24.289888953828175,
+      "forward_saving_from_separate_medians_percent": 24.196376388077145,
+      "disjoint_forward_share_ratio_of_medians_percent": 1.7477731470131568
+    },
+    {
+      "graph": "cora",
+      "policy": "random",
+      "k0": 8,
+      "k1": 2,
+      "disjoint_cache_rss_MiB": 239.3984375,
+      "count_key_rss_MiB": 239.34765625,
+      "rss_paired_saving_percent": 0.026105826494149387,
+      "rss_saving_from_separate_medians_percent": 0.0212120223215706,
+      "disjoint_cache_forward_MiB": 4.75732421875,
+      "count_key_forward_MiB": 3.53564453125,
+      "forward_paired_saving_percent": 25.9715352780862,
+      "forward_saving_from_separate_medians_percent": 25.67997536693011,
+      "disjoint_forward_share_ratio_of_medians_percent": 1.9871993603759424
+    },
+    {
+      "graph": "enron",
+      "policy": "local",
+      "k0": 2,
+      "k1": 8,
+      "disjoint_cache_rss_MiB": 245.5,
+      "count_key_rss_MiB": 243.91796875,
+      "rss_paired_saving_percent": 0.6444119144602856,
+      "rss_saving_from_separate_medians_percent": 0.6444119144602856,
+      "disjoint_cache_forward_MiB": 5.57861328125,
+      "count_key_forward_MiB": 3.86865234375,
+      "forward_paired_saving_percent": 28.42416561047739,
+      "forward_saving_from_separate_medians_percent": 30.652078774617063,
+      "disjoint_forward_share_ratio_of_medians_percent": 2.272347568737271
+    },
+    {
+      "graph": "enron",
+      "policy": "local",
+      "k0": 8,
+      "k1": 2,
+      "disjoint_cache_rss_MiB": 250.99609375,
+      "count_key_rss_MiB": 247.7421875,
+      "rss_paired_saving_percent": 1.010975859408214,
+      "rss_saving_from_separate_medians_percent": 1.2963971675356012,
+      "disjoint_cache_forward_MiB": 8.939453125,
+      "count_key_forward_MiB": 5.630859375,
+      "forward_paired_saving_percent": 37.25675321269342,
+      "forward_saving_from_separate_medians_percent": 37.0111426698711,
+      "disjoint_forward_share_ratio_of_medians_percent": 3.5615905377013464
+    },
+    {
+      "graph": "enron",
+      "policy": "random",
+      "k0": 2,
+      "k1": 8,
+      "disjoint_cache_rss_MiB": 245.62109375,
+      "count_key_rss_MiB": 245.06640625,
+      "rss_paired_saving_percent": 0.23042206966692458,
+      "rss_saving_from_separate_medians_percent": 0.22583056346315855,
+      "disjoint_cache_forward_MiB": 4.724609375,
+      "count_key_forward_MiB": 3.92431640625,
+      "forward_paired_saving_percent": 16.907756813417198,
+      "forward_saving_from_separate_medians_percent": 16.938817693261676,
+      "disjoint_forward_share_ratio_of_medians_percent": 1.9235356796386711
+    },
+    {
+      "graph": "enron",
+      "policy": "random",
+      "k0": 8,
+      "k1": 2,
+      "disjoint_cache_rss_MiB": 248.50390625,
+      "count_key_rss_MiB": 247.01171875,
+      "rss_paired_saving_percent": 0.4988041289023193,
+      "rss_saving_from_separate_medians_percent": 0.6004684282503114,
+      "disjoint_cache_forward_MiB": 5.509765625,
+      "count_key_forward_MiB": 4.603515625,
+      "forward_paired_saving_percent": 16.213674409856104,
+      "forward_saving_from_separate_medians_percent": 16.448068060971288,
+      "disjoint_forward_share_ratio_of_medians_percent": 2.217174654573463
+    }
+  ]
+}
